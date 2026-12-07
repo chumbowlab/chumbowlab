@@ -23,6 +23,10 @@ I’m Paul Chumbow, a founder-support and digital-operations professional who co
 
 **Chumbow Lab** is the portfolio and working identity behind that approach.
 
+### Current operational work
+
+I currently coordinate the digital operations of CMFI Kenya's live WordPress platform, including website operations, SEO, content coordination and technical follow-through. I also provide executive support to the missionary serving in Kenya, including email and calendar coordination, correspondence follow-ups and action tracking. The public [CMFI Kenya case study](./projects/cmfi-kenya/README.md) describes the website work without exposing confidential ministry or hosting information.
+
 ---
 
 ## What can I help you improve?
@@ -56,7 +60,7 @@ A browser-based workflow for recording requests, assigning work, tracking progre
 ### 02 / CMFI Kenya
 **A live WordPress website implementation and digital-presence case study.**
 
-Work covering WordPress implementation, child-theme styling, responsive presentation, content structure, SEO foundations and site operations.
+Work covering WordPress implementation, child-theme styling, responsive presentation, content structure, SEO foundations and ongoing site operations.
 
 [Read the case study](./projects/cmfi-kenya/README.md) · [Visit the live website](https://cmfikenya.com)
 
