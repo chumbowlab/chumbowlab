@@ -90,7 +90,7 @@ Premium SVG identity assets are stored in the assets/clickup-icons/ directory.
 - [GitHub profile](https://github.com/chumbowlab)
 - [CMFI Kenya](https://cmfikenya.com)
 - [LinkedIn](https://www.linkedin.com/in/paul-chumbow)
-- [Notion operating system record](https://app.notion.com/p/42f695e7a37181a8a214db2a3f9ffa91?pvs=204)
+- [Notion operating system record](https://app.notion.com/p/42f695e7a371812eb73efd20b7ed0e0c?pvs=204)
 
 **Owner:** Paul Chumbow · Chumbow Lab · Nairobi, Kenya  
 **Tagline:** Turning Ideas Into Systems That Work.
