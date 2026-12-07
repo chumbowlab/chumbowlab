@@ -1,141 +1,158 @@
 <!--
-  Paul Chumbow | GitHub profile
-  Chumbow Lab — Turning Ideas Into Systems That Work.
-  Positioning: executive assistance, founder support, operations coordination and digital delivery.
+  Paul Chumbow | Chumbow Lab — professional profile
+  Canonical home: https://paulchumbow254.lovable.app
+  Primary positioning: Executive Assistant, Founder Support and Operations Coordination.
 -->
 
 <p align="center">
-  <img src="./assets/chumbow-lab-banner.svg" alt="Paul Chumbow — Chumbow Lab. Turning Ideas Into Systems That Work." width="100%">
+  <a href="https://paulchumbow254.lovable.app">
+    <img src="./assets/chumbow-lab-banner.svg" alt="Paul Chumbow — Chumbow Lab. Turning Ideas Into Systems That Work." width="100%">
+  </a>
 </p>
 
 <p align="center">
-  <a href="https://paulchumbow254.lovable.app?utm_source=github&utm_medium=profile&utm_campaign=github_portfolio"><strong>PORTFOLIO</strong></a>
+  <a href="https://paulchumbow254.lovable.app"><strong>PORTFOLIO & PROFESSIONAL HOME</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/paul-chumbow-4802b1445">LINKEDIN</a>
+  <a href="https://paulchumbow254.lovable.app/hire">HIRE PAUL</a>
   &nbsp;·&nbsp;
-  <a href="https://calendly.com/paulchumbow254/30min">BOOK A 30-MINUTE INTRODUCTION</a>
+  <a href="https://ke.linkedin.com/in/paul-chumbow">LINKEDIN</a>
   &nbsp;·&nbsp;
-  <a href="mailto:paulchumbow254@gmail.com?subject=Executive%20or%20operations%20support%20enquiry">EMAIL PAUL</a>
+  <a href="https://calendly.com/paulchumbow254/30min">BOOK A CONVERSATION</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:paulchumbow254@gmail.com">EMAIL</a>
 </p>
 
-<h1 align="center">I help founders keep the important work moving.</h1>
-<p align="center">Executive assistance&nbsp; · &nbsp;Founder support&nbsp; · &nbsp;Operations coordination&nbsp; · &nbsp;Digital delivery</p>
+<h1 align="center">Executive Assistant & Founder Support</h1>
+<p align="center">Operations Coordination · WordPress & Website Operations · SEO · Practical AI-enabled Workflows</p>
 
-I’m Paul Chumbow, an executive-assistance and founder-support professional based in Nairobi, Kenya. I help founders and small teams keep communication, commitments, meetings, projects and day-to-day operations organised. My work combines dependable coordination with practical digital capability, including WordPress, website operations, SEO and AI-assisted productivity.
+I’m **Paul Chumbow**, an Executive Assistant and Founder Support professional based in Nairobi, Kenya. I help founders, executives and mission-driven teams keep communication, meetings, decisions, commitments and daily operations organised—and make sure agreed work moves forward.
 
-**Chumbow Lab** is my professional and digital-work identity. Its approach is simple: turn moving parts into clear systems, make responsibilities visible and follow through carefully.
+My work combines practical executive support with operations coordination and hands-on digital capability. I bring experience in inbox and calendar coordination, meeting preparation, follow-ups, decision and action tracking, research, records, supplier coordination and stakeholder communication. I also build and maintain WordPress websites, work with WooCommerce, troubleshoot web implementations and apply SEO foundations.
 
-### Current operational work
+**Chumbow Lab** is my professional and digital-work identity. Its promise is simple: **Turning Ideas Into Systems That Work.**
 
-I currently support the missionary serving in Kenya in an executive-assistant capacity, including email and calendar coordination, correspondence follow-ups and action tracking. I also coordinate digital operations for the CMFI Kenya website, including WordPress operations, SEO, content coordination and technical follow-through. The public [CMFI Kenya case study](./projects/cmfi-kenya/README.md) describes the website work without exposing confidential ministry or hosting information.
+## Start here
 
----
+| Need | Best destination |
+|---|---|
+| Hiring, role fit and professional summary | [Hire Paul](https://paulchumbow254.lovable.app/hire) |
+| Executive, founder and operations support | [Services](https://paulchumbow254.lovable.app/services) |
+| Selected work, project roles and limitations | [Portfolio & case studies](https://paulchumbow254.lovable.app/portfolio) |
+| Background, working approach and experience | [About Paul](https://paulchumbow254.lovable.app/about) |
+| Professional articles and practical insights | [Chumbow Lab Insights](https://paulchumbow254.lovable.app/blog) |
+| Verified ALX credentials and learning | [Credentials](https://paulchumbow254.lovable.app/skills-learning) |
+| Responsible AI experiments and notes | [AI Lab](https://paulchumbow254.lovable.app/ai-lab) |
+| Enquiries and project conversations | [Contact](https://paulchumbow254.lovable.app/contact) |
+
+## Experience and professional context
+
+### Executive assistance and founder support — Hailite Entertainment House / In Highlight
+**October 2018 – January 2022**
+
+Worked as Personal Assistant to the Founder for approximately three years, combining administrative, executive and digital coordination. Work included inbox, calendar and phone coordination; scheduling and meeting preparation; agendas, records and follow-ups; supplier coordination; payment, receipt, expense, claims and timesheet records; travel research; and support for promotional initiatives. Also supported social publishing and branding for the business and its artist, designed Photoshop artwork, helped with website, email and account setup and troubleshooting, and served as one of the project managers for two musical events.
+
+[Explore the Hailite work in the portfolio](https://paulchumbow254.lovable.app/portfolio/hailite-entertainment)
+
+### Current executive-assistant and mission support — CMFI Kenya
+I currently support the missionary serving in Kenya in an executive-assistant capacity, including email and calendar coordination, correspondence and commitment follow-up, and stakeholder communication. This is mission support; it should not be confused with a corporate employment claim.
+
+### Current website operations — CMFI Kenya
+I coordinate digital operations for the CMFI Kenya website, including WordPress administration, content coordination and accuracy, maintenance, troubleshooting, SEO foundations and technical follow-through.
+
+- [Visit CMFI Kenya](https://cmfikenya.com)
+- [Read the portfolio case study](https://paulchumbow254.lovable.app/portfolio/cmfi-kenya)
+
+### Project-based WordPress and SEO support — NTHAKA NGO
+Project-based WordPress website administration and SEO support, including maintenance, troubleshooting, theme and site customisation, content and search optimisation. This is described as project-based support, not a full-time employment claim.
+
+[See the relevant portfolio work](https://paulchumbow254.lovable.app/portfolio/nthaka-ngo)
 
 ## How I support founders and teams
 
-<table>
-  <tr>
-    <td width="50%" valign="top"><h3>Executive assistance & founder support</h3>Inbox and calendar coordination, meeting preparation, research, documentation, follow-ups, decision tracking and reliable administrative execution.</td>
-    <td width="50%" valign="top"><h3>Operations coordination</h3>Task visibility, process documentation, stakeholder coordination, project follow-through, hand-offs and practical operating routines.</td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><h3>WordPress & website operations</h3>WordPress implementation, child-theme customisation, maintenance, website troubleshooting and SEO foundations.</td>
-    <td width="50%" valign="top"><h3>Practical AI & workflow improvement</h3>AI-assisted research, drafting, documentation and workflow experiments—with human review and sensible safeguards.</td>
-  </tr>
-</table>
+### Executive assistance and founder support
+Inbox and calendar coordination, scheduling, meeting preparation, agenda and record keeping, correspondence, research, travel and event support, supplier coordination, follow-up, decision tracking and dependable administrative execution.
 
-## Selected work
+### Operations coordination
+Task visibility, priorities, action ownership, documentation, stakeholder communication, operating routines, hand-offs, weekly reviews and practical process improvement.
 
-These projects show how I approach operational and digital problems. Prototype status and technical limitations are stated openly.
+### WordPress, WooCommerce and website operations
+More than 12 WordPress websites built. Hands-on work includes theme and child-theme customisation, template and header changes, custom PHP, CSS, JavaScript, WooCommerce, maintenance, troubleshooting and website administration.
 
-### 01 / CMFI Kenya
-**A live WordPress website implementation and digital-operations case study.**
+### SEO and digital publishing
+On-page and technical SEO foundations, content structure, indexing support, Rank Math, Yoast SEO, JSON-LD structured data and internal-link hygiene. These are implementation capabilities, not a guarantee of search rankings, traffic or commercial results.
 
-Work covering WordPress implementation, child-theme styling, responsive presentation, content structure, SEO foundations and ongoing site operations.
+### Practical AI-enabled workflows
+AI-assisted research, drafting, documentation and workflow exploration using tools such as ChatGPT, Claude and DeepSeek, with human review, confidentiality and evidence checks. AI is a supporting capability, not a claim of AI engineering or unverified production deployments.
 
-[Read the case study](./projects/cmfi-kenya/README.md) · [Visit the live website](https://cmfikenya.com)
+## Selected work and evidence
 
-### 02 / Executive Operating System
-**A structured operating architecture for executive coordination, ministry operations, client delivery, professional growth and personal planning.**
+### CMFI Kenya — live website and digital operations
+WordPress implementation and continuing digital operations, including content structure, site maintenance, SEO foundations and technical follow-through.
 
-The system connects operating areas with clear ownership, workflow standards, management views, cross-platform source-of-truth rules and evidence-led governance.
+- [Portfolio case study](https://paulchumbow254.lovable.app/portfolio/cmfi-kenya)
+- [Live website](https://cmfikenya.com)
 
-[Read the Executive Operating System implementation](./projects/chumbow-lab-executive-operating-system/README.md) · [Open the Notion operating record](https://app.notion.com/p/42f695e7a371812eb73efd20b7ed0e0c?pvs=204)
+### Hailite Entertainment — founder support and creative coordination
+Founder-support work from October 2018 to January 2022, including administrative follow-through, event coordination, social publishing and creative support.
 
-### 03 / Founder Operations Hub
-**A lightweight workspace for recurring founder-support activities.**
+- [Portfolio case study](https://paulchumbow254.lovable.app/portfolio/hailite-entertainment)
 
-Daily briefs, task tracking, meeting preparation, follow-ups, weekly reviews and file-based exports in a browser-based prototype.
+### Founder Operations Hub — self-initiated portfolio demonstration
+A Google Sheets and Google Calendar operating hub demonstrating priorities, task tracking, meeting preparation, follow-ups, daily briefs and weekly reviews. It is a portfolio demonstration, not a production SaaS product or a measured client outcome.
 
-- HTML · CSS · Vanilla JavaScript
-- Browser-local data, CSV task export, ICS calendar export and JSON backup
-- No authentication, hosted database, cloud sync or live Google Workspace integration
+- [Portfolio case study](https://paulchumbow254.lovable.app/portfolio/founder-operations-hub)
 
-[Explore the project](./projects/founder-operations-hub/README.md) · [Architecture](./projects/founder-operations-hub/ARCHITECTURE.md)
+### WordPress and WooCommerce
+Selected evidence of WordPress implementation, customisation, maintenance, WooCommerce and SEO foundations.
 
-### 04 / Property Operations
-**A maintenance-coordination prototype for landlords and property managers.**
+- [Portfolio case study](https://paulchumbow254.lovable.app/portfolio/wordpress-woocommerce)
 
-A browser-based workflow for recording requests, assigning work, tracking progress, documenting completion and reviewing estimated versus actual costs.
+### Property Operations — browser-based prototype
+A maintenance coordination prototype for recording requests, assignment, progress, completion evidence and estimated versus actual costs. The app uses browser-local storage; it has no hosted multi-user backend, authentication or shared cloud database.
 
-- HTML · CSS · Vanilla JavaScript
-- Browser-local storage, CSV export and JSON backup
-- No hosted backend or shared multi-user storage
+- [Source repository](https://github.com/chumbowlab/chumbow-lab-property-operations)
+- [Portfolio overview](https://paulchumbow254.lovable.app/portfolio)
 
-[Explore Property Operations](https://github.com/chumbowlab/chumbow-lab-property-operations) · [Read the workflow template](https://github.com/chumbowlab/chumbow-lab-property-operations/blob/main/resources/MAINTENANCE-WORKFLOW-TEMPLATE.md)
+### NyumbaFlow and MtaaLens — concepts and prototypes
+NyumbaFlow explores maintenance coordination for landlords and property managers in Kenya; it is not a launched product. MtaaLens explores civic accountability and community reporting, with Kiswahili support and privacy-conscious suppression for small groups. Prototype status and limitations are stated in the portfolio.
 
-### 05 / Follow-up Desk
-**A small, local-first tool for keeping commitments visible.**
+- [Portfolio and project evidence](https://paulchumbow254.lovable.app/portfolio)
 
-Add and edit follow-ups, record next actions and due dates, search and filter records, track overdue items and export a CSV—all in the browser without an account or server.
+### ALX credentials
+- **ALX Virtual Assistant Certificate** — 21 October 2026. [Verify certificate](https://ehub.alxafrica.com/ob3/verify-certificate/c3c35809-f985-4e8e-88af-7b1554b5efd3)
+- **ALX AI Career Essentials (AiCE)** — 29 October 2026. [Verify certificate](https://ehub.alxafrica.com/ob3/verify-certificate/342093e3-2fbd-4d87-a375-78eb53ed78ed)
 
-[Open the tool](./tools/follow-up-desk/index.html) · [Read how it works](./tools/follow-up-desk/README.md)
-
-### 06 / Operations & Automation Toolkit
-**Reusable resources for assistants, founders and small teams.**
-
-Daily briefs, meeting-to-action, follow-up and process-documentation templates, plus workflow scoping, SOP, WordPress maintenance and AI review resources.
-
-[Open the toolkit](./resources/operations-automation-toolkit/README.md)
-
-## Practical resource library
-
-| Resource | Use it to |
-|---|---|
-| [Operations & Automation Toolkit](./resources/operations-automation-toolkit/README.md) | Structure recurring administrative and operations work |
-| [Workflow Scoping Brief](./resources/operations-automation-toolkit/templates/workflow-scoping-brief.md) | Understand a process before changing it |
-| [Standard Operating Procedure](./resources/operations-automation-toolkit/templates/standard-operating-procedure.md) | Document repeatable work |
-| [WordPress Maintenance Checklist](./resources/operations-automation-toolkit/templates/wordpress-maintenance-checklist.md) | Organise routine site care |
-| [AI Workflow Review](./resources/operations-automation-toolkit/templates/ai-workflow-review.md) | Evaluate privacy, testing and human oversight |
-| [Follow-up Desk](./tools/follow-up-desk/index.html) | Track commitments and export follow-ups to CSV |
-| [WordPress Operations Playbook](./resources/wordpress-operations-playbook/README.md) | Follow a structured website-maintenance process |
-| [AI Workflow Lab](./resources/ai-workflow-lab/README.md) | Explore practical, human-reviewed AI use cases |
+[View credentials and learning context](https://paulchumbow254.lovable.app/skills-learning)
 
 ## How I work
 
-1. **Clarify the outcome.** Confirm the objective, priority, deadline and people involved.
-2. **Organise the moving parts.** Make actions, dependencies and follow-ups visible.
-3. **Execute reliably.** Use the appropriate tools and agreed process.
-4. **Check the details.** Review names, dates, links, figures and deliverables.
-5. **Communicate clearly.** Share progress, flag blockers and confirm what is complete.
+1. **Clarify the outcome.** Agree the objective, priority, deadline, people involved and decision authority.
+2. **Organise the moving parts.** Make next actions, owners, dependencies and follow-ups visible.
+3. **Execute reliably.** Use the right tools and agreed process; escalate exceptions early.
+4. **Check the details.** Verify names, dates, links, figures, records and deliverables.
+5. **Close the loop.** Confirm what is complete, document what remains and communicate the next action.
 
-## Tools & working methods
+## Tools and working methods
 
-**Executive and operations:** Google Workspace, ClickUp, Notion, coordination, documentation and reporting  
-**Web and digital:** WordPress, WooCommerce, PHP, HTML, CSS, JavaScript  
-**AI and workflow improvement:** ChatGPT, Claude, DeepSeek, Lovable, Base44, Zapier  
-**Visibility:** SEO foundations, Rank Math, Google Analytics 4 and Search Console
+**Executive support and operations:** Google Workspace, calendar and inbox coordination, ClickUp, Notion, documentation, reporting and follow-up systems.
 
-Tools are selected to fit the problem; a tool name is not a claim that every integration is deployed in every project.
+**Web and digital delivery:** WordPress, WooCommerce, PHP, HTML, CSS, JavaScript, Rank Math, Yoast SEO and JSON-LD.
 
-## Start a conversation
+**AI and workflow improvement:** ChatGPT, Claude, DeepSeek, Lovable, Base44 and Zapier—used where appropriate with human oversight.
 
-Need dependable executive support, clearer operations or practical website support? Share the outcome you need, where the current process gets stuck and any useful context. For a focused first conversation, book a 30-minute Google Meet session.
+A tool name indicates familiarity or use in the relevant work; it does not mean every integration is deployed in every project.
 
-**[Book a Professional Discovery & Collaboration call](https://calendly.com/paulchumbow254/30min)** · [Email Paul](mailto:paulchumbow254@gmail.com?subject=Executive%20or%20operations%20support%20enquiry) · [View the portfolio](https://paulchumbow254.lovable.app?utm_source=github&utm_medium=profile&utm_campaign=github_portfolio)
+## Professional link directory
 
-I aim to respond to genuine enquiries within **one business day**. The booking page displays available times in your local timezone.
+- **Canonical portfolio:** [paulchumbow254.lovable.app](https://paulchumbow254.lovable.app)
+- **LinkedIn:** [Paul Chumbow](https://ke.linkedin.com/in/paul-chumbow)
+- **GitHub:** [chumbowlab](https://github.com/chumbowlab)
+- **Property Operations source:** [chumbow-lab-property-operations](https://github.com/chumbowlab/chumbow-lab-property-operations)
+- **Book a conversation:** [Professional Discovery & Collaboration](https://calendly.com/paulchumbow254/30min)
+- **Email:** [paulchumbow254@gmail.com](mailto:paulchumbow254@gmail.com)
+
+Need dependable executive support, clearer operations or practical website support? Share the outcome you need, the current challenge and any useful context.
 
 ---
 
-<p align="center"><sub><strong>Paul Chumbow</strong> · Chumbow Lab · Nairobi, Kenya</sub><br><sub>Turning Ideas Into Systems That Work.</sub></p>
+<p align="center"><strong>Paul Chumbow</strong> · Chumbow Lab · Nairobi, Kenya<br><sub>Turning Ideas Into Systems That Work.</sub></p>
