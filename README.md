@@ -95,7 +95,7 @@ Daily briefs, meeting-to-action, follow-up and process-documentation templates, 
 
 The system connects operational areas with clear ownership, workflow standards, management views, cross-platform source-of-truth rules and evidence-led governance.
 
-[Read the Executive Operating System implementation](./projects/chumbow-lab-executive-operating-system/README.md) · [Open the Notion operating record](https://app.notion.com/p/42f695e7a37181a8a214db2a3f9ffa91?pvs=204)
+[Read the Executive Operating System implementation](./projects/chumbow-lab-executive-operating-system/README.md) · [Open the Notion operating record](https://app.notion.com/p/42f695e7a371812eb73efd20b7ed0e0c?pvs=204)
 
 ## A practical resource library
 
