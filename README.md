@@ -124,6 +124,16 @@ NyumbaFlow explores maintenance coordination for landlords and property managers
 
 [View credentials and learning context](https://paulchumbow254.lovable.app/skills-learning)
 
+## Practical field guides
+
+These public companion resources share practical approaches to executive assistance, operations coordination, WordPress operations and responsible AI use. They supplement the portfolio; they are not presented as client-result case studies.
+
+- [A practical founder-support operating system](./articles/founder-support-operating-system.md)
+- [The meeting-to-action workflow for executive assistants](./articles/meeting-to-action-workflow-for-executive-assistants.md)
+- [WordPress operations and SEO hygiene for small organisations](./articles/wordpress-operations-seo-checklist.md)
+- [Responsible AI in executive support](./articles/responsible-ai-in-executive-support.md)
+- [All Chumbow Lab field guides](./articles/README.md)
+
 ## How I work
 
 1. **Clarify the outcome.** Agree the objective, priority, deadline, people involved and decision authority.
