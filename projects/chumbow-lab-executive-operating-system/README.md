@@ -75,14 +75,14 @@ These links do not imply automatic two-way synchronisation. Each platform remain
 The ClickUp architecture includes:
 - Four new operating Spaces
 - A Personal Operations folder
-- Thirteen folders and twenty-six lists
+- Thirteen folders and twenty-seven lists
 - Five pinned operational views
 - Eight operating tags
 - An active ClickUp AI Skill: **Chumbow Lab Executive Operations Standard**
 
 Premium SVG identity assets are stored in the assets/clickup-icons/ directory.
 
-**Important implementation boundaries:** Native ClickUp Doc creation returned Access denied in the connected workspace session. Native Dashboard creation was not exposed by the available connected operation catalog, so pinned list views are used for navigation. HubSpot was connected but not onboarded; Metricool had no social network connected; Google Calendar metadata reported UTC. No live two-way integrations, external-message automations, CRM updates or production website changes were enabled as part of this build.
+**Important implementation boundaries:** Native ClickUp Doc creation returned Access denied in the connected workspace session. Native Dashboard creation was not exposed by the available connected operation catalog, so pinned list views are used for navigation. HubSpot's goal is set to manageSalesPipeline but onboarding remains incomplete; Metricool has no social network connected; Google Calendar metadata reports UTC while some event instances explicitly use Africa/Nairobi. No live event-driven two-way integrations or automatic external-message/calendar actions were enabled as part of this build.
 
 ## Public evidence and further context
 
@@ -94,3 +94,16 @@ Premium SVG identity assets are stored in the assets/clickup-icons/ directory.
 
 **Owner:** Paul Chumbow · Chumbow Lab · Nairobi, Kenya  
 **Tagline:** Turning Ideas Into Systems That Work.
+
+
+## Operating system update — 7 December 2026
+
+The Notion Operations HQ now contains the [Executive Operating System Integration Blueprint](https://app.notion.com/p/42f695e7a371812eb73efd20b7ed0e0c?pvs=204), and its integration register and source-of-truth decision have been updated. ClickUp is the target execution system; Notion remains the knowledge and governance layer. Existing Notion tasks and Professional Services client records are preserved pending reconciliation.
+
+Two recurring ChatGPT operations automations have been created:
+- Daily Executive Briefing — starts 8 December 2026, approximate 08:00 Africa/Nairobi. [Automation](https://chatgpt.com/automations/6b1688de36dc81919847a53ea6d008f2)
+- Weekly Operations Review — starts Monday 14 December 2026, approximate 08:00 Africa/Nairobi. [Automation](https://chatgpt.com/automations/6b1688e397f88191a0b00e7c6825b43b)
+
+These scheduled reviews can prepare Gmail drafts and reconcile clearly matching records where tools permit, but they are not a real-time two-way sync. They do not send emails, invite calendar attendees, change CRM records, publish social content or modify production websites without review.
+
+Outstanding: native ClickUp dashboards, native master Docs, custom fields, migration of active Notion tasks, and a tested event-driven sync provider/webhook layer. ClickUp's daily connector limit was reached during this implementation; no pending feature is represented as complete.
