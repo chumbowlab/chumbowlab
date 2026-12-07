@@ -11,9 +11,11 @@
 <p align="center">
   <a href="https://paulchumbow254.lovable.app?utm_source=github&utm_medium=profile&utm_campaign=github_portfolio"><strong>PORTFOLIO</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/paul-chumbow">LINKEDIN</a>
+  <a href="https://www.linkedin.com/in/paul-chumbow-4802b1445">LINKEDIN</a>
   &nbsp;·&nbsp;
-  <a href="mailto:paulchumbow254@gmail.com?subject=Project%20or%20workflow%20enquiry">START A CONVERSATION</a>
+  <a href="https://calendly.com/paulchumbow254/30min">BOOK A 30-MINUTE INTRODUCTION</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:paulchumbow254@gmail.com?subject=Project%20or%20workflow%20enquiry">EMAIL PAUL</a>
 </p>
 
 <h1 align="center">I turn operational friction into practical systems.</h1>
@@ -133,13 +135,13 @@ The system connects operational areas with clear ownership, workflow standards, 
 
 Tools are selected to fit the problem; a tool name is not a claim that every integration is deployed in every project.
 
-## Have a workflow, website or operations challenge?
+## Start a conversation
 
-Send a short note describing what you are trying to achieve, where the current process gets stuck and what a useful outcome would look like.
+Have a workflow, website or operations challenge? Share the outcome you need, where the current process gets stuck and any useful context. For a focused first conversation, book a 30-minute Google Meet session.
 
-**[Email Paul about a project](mailto:paulchumbow254@gmail.com?subject=Project%20or%20workflow%20enquiry)** · [View the portfolio](https://paulchumbow254.lovable.app?utm_source=github&utm_medium=profile&utm_campaign=github_portfolio)
+**[Book a Professional Discovery & Collaboration call](https://calendly.com/paulchumbow254/30min)** · [Email Paul](mailto:paulchumbow254@gmail.com?subject=Project%20or%20workflow%20enquiry) · [View the portfolio](https://paulchumbow254.lovable.app?utm_source=github&utm_medium=profile&utm_campaign=github_portfolio)
 
-I aim to respond to genuine enquiries within **one business day**.
+I aim to respond to genuine enquiries within **one business day**. The booking page displays available times in your local timezone.
 
 ---
 
