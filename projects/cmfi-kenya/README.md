@@ -2,44 +2,44 @@
 
 **Project:** Christian Missionary Fellowship International Kenya  
 **Website:** [cmfikenya.com](https://cmfikenya.com)  
-**Platform:** WordPress  
-**Project type:** Website implementation, customization and digital presence  
-**Status:** Live website
+**Platform:** WordPress on Hostinger  
+**Project type:** Website implementation, customization, SEO and ongoing digital operations  
+**Status:** Live production website; ongoing operations and quality assurance
 
 ---
 
-## What was the project about?
+## Project overview
 
-CMFI Kenya is the Kenyan branch website for Christian Missionary Fellowship International, a Christian ministry focused on reaching people and making disciples.
+CMFI Kenya is the Kenyan branch website for Christian Missionary Fellowship International, a Christian ministry focused on reaching people and making disciples. The project is to maintain a clear, welcoming and dependable digital home for the ministry: one that communicates its mission, introduces its ministry areas and makes verified information easier for visitors to find.
 
-The goal of this project was to build a clear, welcoming and maintainable digital home for the ministry: one that communicates its mission, introduces its ministry areas, and makes key information easier for visitors to find.
+## My contribution
 
-## What did I contribute?
+I serve in the website's implementation and operational coordination, including:
 
-I worked on the WordPress implementation and technical development of the website, including:
-
-- WordPress setup, configuration and ongoing site implementation.
+- WordPress setup, configuration and ongoing site operations.
 - Custom child-theme styling and layout refinements.
-- Responsive presentation across desktop and mobile screens.
-- Website structure and content presentation for the ministry's identity, mission and areas of work.
-- Search-engine optimization foundations and structured website metadata.
-- Performance and image optimization work.
-- Site maintenance, troubleshooting and backup preparation.
+- Responsive presentation and front-end improvements.
+- Content architecture for ministry identity, mission, ministry areas and visitor journeys.
+- Search-engine optimization foundations, structured metadata and indexing support.
+- Google Analytics 4 and Google Search Console configuration.
+- Forms, email-delivery coordination and troubleshooting.
+- Website maintenance, plugin oversight, security-alert review and backup planning.
+- Coordination of content updates and operational requirements with ministry leadership.
 
-## What was the website design direction?
+## Design direction
 
-The design direction combines a clean editorial layout with a restrained ministry-inspired palette:
+The site uses a restrained ministry-inspired palette and a clean editorial layout:
 
 - Deep green: `#1e5239`
 - Warm neutral: `#f4efe4`
 - Clear typography, accessible spacing and responsive components.
 - Consistent content cards and subtle interaction details.
 
-The intention is to make the site feel contemporary and easy to navigate without losing the character and purpose of the ministry.
+The intention is to make the site contemporary and easy to navigate without losing the character and purpose of the ministry.
 
-## What ministry information does the site present?
+## Public content architecture
 
-The website's content architecture supports information about the ministry's mission and work, including:
+The website supports information about the ministry's mission and work, including:
 
 - Children
 - Youth and Student ministry
@@ -47,50 +47,52 @@ The website's content architecture supports information about the ministry's mis
 - Internet and Radio Vision
 - Book ministry
 - Online Bible Course
+- Fellowship and visitor information
+- Discipleship resources and sermon reflections
+- Member welcome and community guidance
 
-The content is organized around the ministry's emphasis on making disciples, with its biblical foundation in the Great Commission (Matthew 28).
+The content is organized around the ministry's emphasis on making disciples, with its biblical foundation in the Great Commission (Matthew 28:18–20).
 
-## Verified ministry information reflected on the live site
+## Verified ministry information reflected on the site
 
-The live website presents the latest national membership snapshot supplied by CMFI Kenya leadership: approximately **2,200 members and 32 house churches, last reported in January 2026**. These are historical figures, not a current November 2026 count; actual totals may have changed, and no newer verified national figures are available yet.
+The latest national membership figures supplied by CMFI Kenya leadership were approximately **2,200 members and 32 house churches, last reported in January 2026**. These are historical figures, not a current December 2026 count; a new annual return is expected in January 2027.
 
-The international goal described in the leadership interview is **one billion people across 250 nations**, organised in **25 million house churches by 2065**.
+The international vision stated in the latest leadership interview is **one billion disciples from 215 nations by 2065**. This is presented as the ministry's stated vision, not as a current achievement or independently verified membership statistic.
 
-The weekly gathering information distinguishes the Wednesday daytime prayer meeting from evening fellowship: **two or more people gather to pray from noon to 2:00 p.m. during the general partial fast**; in Nairobi, house churches meet in the evening for breaking of bread and breaking the fast. Local arrangements may vary.
-
-## What technical approach was used?
+## Technical approach
 
 | Area | Implementation |
 |---|---|
 | CMS | WordPress |
+| Hosting | Hostinger |
 | Theme work | Custom child-theme implementation and styling |
 | Front end | Responsive layouts and CSS refinements |
 | SEO | Rank Math configuration, sitemap and structured metadata work |
-| Analytics | Google Analytics 4 setup |
-| Search visibility | Google Search Console setup and sitemap submission |
+| Analytics | Google Analytics 4 |
+| Search visibility | Google Search Console and sitemap submission |
 | Media | Image preparation and optimization |
-| Maintenance | Backup and site-health practices |
+| Operations | Forms, email-delivery checks, maintenance and security review |
 
-## What does this project demonstrate?
-
-This project brings together several practical skills:
+## What the project demonstrates
 
 1. **WordPress implementation** — working with a live content-management system and theme structure.
-2. **Front-end customization** — refining the visual experience beyond a default theme.
+2. **Front-end customization** — refining the visitor experience beyond a default theme.
 3. **Content architecture** — presenting organizational information in a clear and useful way.
-4. **SEO foundations** — configuring metadata, indexing support and analytics tools.
-5. **Operational ownership** — considering backups, maintenance and the long-term manageability of a live website.
+4. **SEO foundations** — configuring metadata, indexing support and analytics.
+5. **Operational ownership** — coordinating content, maintenance, security checks and long-term manageability of a live website.
+6. **Stakeholder coordination** — translating leadership-provided information into a maintainable public digital experience.
 
-## Where can you explore the project?
+## Explore the project
 
 - **Live website:** [cmfikenya.com](https://cmfikenya.com)
 - **Chumbow Lab portfolio:** [paulchumbow254.lovable.app](https://paulchumbow254.lovable.app)
+- **GitHub project documentation:** [CMFI Kenya case study](https://github.com/chumbowlab/chumbowlab/tree/main/projects/cmfi-kenya)
 
-## What are the scope and transparency notes?
+## Scope and transparency
 
-This repository page is a portfolio case study, not a copy of the ministry's production website. It does not contain the site's database, private media, credentials, hosting configuration or confidential information.
+This repository page is a portfolio case study, not a copy of the ministry's production website. It does not contain the site's database, private media, credentials, hosting configuration or confidential ministry information.
 
-The live website is the reference for the current public experience. Features and integrations should be understood according to what is actually available on the live site; this case study describes the implementation work and technical areas covered, not a claim that every planned enhancement is already deployed.
+The live website is the reference for the current public experience. Features and integrations should be understood according to what is actually available on the live site; this case study describes work performed and technical areas covered, not a claim that every planned enhancement is already deployed.
 
 ---
 
