@@ -89,6 +89,14 @@ Daily briefs, meeting-to-action, follow-up and process-documentation templates, 
 
 [Open the toolkit](./resources/operations-automation-toolkit/README.md)
 
+### 06 / Executive Operating System
+
+**A structured ClickUp architecture for executive coordination, ministry operations, client delivery, professional growth and personal planning.**
+
+The system connects operational areas with clear ownership, workflow standards, management views, cross-platform source-of-truth rules and evidence-led governance.
+
+[Read the Executive Operating System implementation](./projects/chumbow-lab-executive-operating-system/README.md) · [Open the Notion operating record](https://app.notion.com/p/42f695e7a37181a8a214db2a3f9ffa91?pvs=204)
+
 ## A practical resource library
 
 | Resource | Use it to |
