@@ -13,3 +13,12 @@
 - Gmail Business: ALX Tambali ceremony invitation states 10 Dec 2026, 14:00 EAT at Nation Centre, with arrival from 13:40. No Calendar event was created because the invitation has not been accepted/registered in source.
 - Google security alerts report Slack and Ahrefs access grants to paulchumbow57@gmail.com. Verify both grants in Google Account security settings; no access was revoked.
 - Metricool is not exposed as a connected tool in this run. Lovable project knowledge was read and is being updated with this verified state. No production website or social content was changed.
+
+
+## HQ Tasks count reconciliation — 9 December 2026
+
+Direct read-only HQ Tasks query: 55 records total; 42 open (Not started/In progress), 13 Done, 0 Archived. All 42 open records have no recorded assignee. Six open tasks are overdue; two open P1 career tasks are due 10 December (Pavago assessment and Remote Roles reapplication). No HQ Tasks rows have a createdTime on or after 8 December; the prior 52/39 figures were an undercount, not three newly created tasks. No Notion source rows were changed.
+
+## Additional current alert
+
+Google Search Console emailed a 7 December 2026 indexing alert for collactgo.com: Blocked by robots.txt, other 4xx issue, and Excluded by noindex tag. No changes were made; inspect the affected URL list before altering this separate site's indexing rules.
