@@ -22,3 +22,11 @@ Direct read-only HQ Tasks query: 55 records total; 42 open (Not started/In progr
 ## Additional current alert
 
 Google Search Console emailed a 7 December 2026 indexing alert for collactgo.com: Blocked by robots.txt, other 4xx issue, and Excluded by noindex tag. No changes were made; inspect the affected URL list before altering this separate site's indexing rules.
+
+## ClickUp workspace-wide read and HubSpot delta — 9 December 2026
+
+Workspace-wide ClickUp task read returned seven records outside the four target operating Spaces: six in the preserved Professional Services Space (two client records, two engagements, two deliverables) and one active AI Skill in Shared with me. The six Professional Services records are all unassigned and use generic Meridian/Northstar names; provenance is ambiguous and they may be sample/test records. They were not changed or migrated. Two deliverables have due dates that have passed (6 Dec and 9 Dec 04:00 EAT); treat them as unverified commitments until provenance is confirmed. The existing [Chumbow Lab Executive Operations Standard AI Skill](https://app.clickup.com/t/123rgxue23w) is active and assigned to Paul.
+
+ClickUp workspace-level and five Space-level custom-field reads returned no definitions. Native dashboard/custom-field/template/automation creation actions are not exposed; three Doc creation attempts returned Access denied.
+
+HubSpot live search: 77 contacts, 56 companies, 0 deals. A new “ClickUp Team” contact and `mail.clickup.com` company have creation timestamps on 9 Dec. Their source/actor is unverified because HubSpot audit-log read permission `account.audit_logs.read` is missing. No CRM records were changed.
