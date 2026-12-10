@@ -30,3 +30,15 @@ Workspace-wide ClickUp task read returned seven records outside the four target 
 ClickUp workspace-level and five Space-level custom-field reads returned no definitions. Native dashboard/custom-field/template/automation creation actions are not exposed; three Doc creation attempts returned Access denied.
 
 HubSpot live search: 77 contacts, 56 companies, 0 deals. A new “ClickUp Team” contact and `mail.clickup.com` company have creation timestamps on 9 Dec. Their source/actor is unverified because HubSpot audit-log read permission `account.audit_logs.read` is missing. No CRM records were changed.
+
+
+## Daily verification update — 10 December 2026
+
+- ClickUp authenticated-user read confirms 10 Dec 2026, Africa/Nairobi. The available connector does not expose a direct daily write-quota/reset status. Prior native Doc creation attempts returned Access denied; no ClickUp writes were retried. Brain standard/premium model entitlements are separate from the ClickUp API write quota.
+- Pavago Notion task remains Not started with no evidence recorded; the recorded 10 Dec deadline (05:56 EAT) has passed. Confirm whether the assessment link still accepts submissions. Remote Roles remains Not started with no evidence recorded; its date-only deadline is 10 Dec.
+- ALX Tambali invitation confirms 10 Dec 2026, 14:00 EAT at Nation Centre, arrival from 13:40. Invitation is not a confirmed Calendar event; no event created or changed.
+- Google security alerts on 7 Dec confirm Slack and Ahrefs data-access grants to paulchumbow57@gmail.com. Owner verification remains required; no permissions revoked.
+- WordPress live plugin inventory reports CMFI Kenya 38 plugins (26 active, 12 inactive), 12 updates available. collactgo.com also reports several updates, including Wordfence 9.1.1 to 9.2.1. No production updates applied; PHP/Core status and fresh restorable backups remain unverified.
+- Rank Math 9 Dec email states existing connected websites remain connected under the upcoming Free-account change; no action required for current sites.
+- Metricool appears in Business Gmail, but no usable Metricool connector is exposed. Hostinger Mail message search unavailable because mailbox resource ID was not exposed. HubSpot audit-log permission remains missing. No email, CRM or social mutations.
+- No ClickUp dashboards, native Docs, custom fields, templates, automations or task migrations were created or verified. Professional Services and all Notion source records remain preserved.
