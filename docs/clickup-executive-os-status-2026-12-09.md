@@ -56,3 +56,8 @@ HubSpot live search: 77 contacts, 56 companies, 0 deals. A new “ClickUp Team�
 - Google security grants for Slack and Ahrefs require owner verification in Google Account security. HubSpot audit-log permission remains missing. Metricool has no usable connected analytics/publishing tool.
 - Confidential pastoral correspondence remains restricted to an authorised pastoral channel; no general CRM/task record or reply draft created.
 - No emails sent, labels changed, calendar events altered, CRM records changed, social posts published, production WordPress content/plugins changed, or Notion source records deleted, archived or migrated.
+
+
+## ClickUp custom-field creation test — 10 December 2026, 18:17 EAT
+
+The ClickUp operator catalogue exposes a generic `field.create` operation but not native dashboard or document creation operators. Workspace-level and all five Space-level custom-field reads returned empty definitions. A single approved-schema Workstream dropdown creation attempt through the generic operator returned HTTP 400; immediate workspace-level read-back remained empty. No custom field was created. The initial operation-specific attempt was rejected before an upstream write because the operator accepts only `create_field`. No further ClickUp writes were attempted. The daily API quota/reset status remains unexposed, so availability is not confirmed. Do not claim the custom-field schema is implemented.
