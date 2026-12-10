@@ -42,3 +42,17 @@ HubSpot live search: 77 contacts, 56 companies, 0 deals. A new “ClickUp Team�
 - Rank Math 9 Dec email states existing connected websites remain connected under the upcoming Free-account change; no action required for current sites.
 - Metricool appears in Business Gmail, but no usable Metricool connector is exposed. Hostinger Mail message search unavailable because mailbox resource ID was not exposed. HubSpot audit-log permission remains missing. No email, CRM or social mutations.
 - No ClickUp dashboards, native Docs, custom fields, templates, automations or task migrations were created or verified. Professional Services and all Notion source records remain preserved.
+
+
+## Implementation follow-through — 10 December 2026, 18:05 EAT
+
+- Hostinger Mail `admin@cmfikenya.com`: created and read back three unsent drafts. Francis Mlelwa — clarify whether the enquiry is about membership, volunteering or a ministry/operations role. Posta Kenya — request the correct invoice and billing details because the attachment received is `CHRISTIAN FELLOWSHIP.docx`, not an obvious invoice. Rev. Augustine Makau — request ministry profile and proposed fellowship areas before leadership review.
+- Immigration Directorate reply: directs Paul to Foreign Nationals Management WhatsApp +254 110-923424 or +254 110-923425. This is not a written confirmation of the permitted-stay end date. No message sent or application changed.
+- Existing Gmail Primary Pavago response draft was read back. Three other Joseph Joel drafts already exist; no duplicate Gmail draft was created and nothing was sent.
+- Live WordPress plugin inventory: CMFI Kenya 38 installed / 26 active / 12 updates available; collactgo.com 17 installed / 17 active / 10 updates available. No production changes.
+- WordPress.com account security: 2FA disabled, enhanced security disabled, one active session, score 30. Connected-app inventory for that WordPress account shows ChatGPT (current), Rank Math and WordPress.com; it does not verify the separate Google-account Slack/Ahrefs grants.
+- Jetpack backup listing is not exposed for the Hostinger-managed CMFI site. PHP/Core version reads are not supported for this site through the WordPress.com hosting endpoints. No current restorable backup or PHP/Core patch status verified; plugin updates remain gated on Hostinger hPanel access and a tested backup/rollback path.
+- ClickUp searches for Pavago, Remote Roles and CMFI security returned zero results. No matching task was updated and no duplicate created. The connector exposes no direct daily API write-quota/reset status; prior native Doc creation returned Access denied. No ClickUp writes retried. Dashboards, native Docs, fields, automations and Notion task migration remain queued.
+- Google security grants for Slack and Ahrefs require owner verification in Google Account security. HubSpot audit-log permission remains missing. Metricool has no usable connected analytics/publishing tool.
+- Confidential pastoral correspondence remains restricted to an authorised pastoral channel; no general CRM/task record or reply draft created.
+- No emails sent, labels changed, calendar events altered, CRM records changed, social posts published, production WordPress content/plugins changed, or Notion source records deleted, archived or migrated.
