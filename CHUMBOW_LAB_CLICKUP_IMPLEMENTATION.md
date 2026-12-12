@@ -41,3 +41,10 @@ The hierarchy readback confirms the four operating Spaces and existing Professio
 Notion Operations HQ and the Automation & Integration Register were updated with these verified results. Notion source tasks and Professional Services records remain preserved. No email was sent, no calendar event changed, no CRM record modified, no social content published and no production WordPress content changed.
 
 The approved dashboard and custom-field specification is documented in the ClickUp page https://app.clickup.com/1200410000017269/docs/123rgxu5hvn-315/123rgxu5hvn-195. This is a specification only; no dashboards or custom fields have been created.
+
+## Cross-platform snapshot — 12 December 2026
+
+- Notion HQ Tasks: 55 records (38 Not started, 4 In progress, 13 Done); no active task created after 11 Dec. 35 verified active tasks remain migrated; seven ambiguous playbook ideas remain deferred.
+- HubSpot: 82 contacts, 58 companies, 0 deals. A new contact, Constance from Ahrefs (constance.tan@ahrefs.com), was created 11 Dec and remains unclassified pending review. Audit-log permission is unavailable, so the actor cannot be verified. No CRM records changed.
+- WordPress: CMFI Kenya 38 plugins (26 active, 12 inactive), 14 updates available; collactgo.com 17 active plugins, 13 updates available. Wordfence 9.2.0 on CMFI and 9.1.1 on collactgo.com, with 9.2.1 offered on both. No production updates applied.
+- Metricool connector not available. Calendar read-only; no event changes. Gmail/Hostinger drafts saved for review; no email sent. No production website or social publication changes.
