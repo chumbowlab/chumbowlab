@@ -24,3 +24,18 @@ The connected ClickUp workspace contains dedicated Executive Office, CMFI Kenya,
 
 ## Change-control boundaries
 No production WordPress content or settings were changed, no CRM records were modified, no calendar events were created or altered, no email was sent, and no social content was published. The existing Professional Services records were left untouched. Public case studies must describe only verified capabilities and must not imply live two-way sync.
+
+
+## 12 December 2026 — native Docs follow-through
+
+Four native ClickUp Docs were created and read back successfully:
+- Executive Operating System: https://app.clickup.com/1200410000017269/docs/123rgxu5hvn-315
+- Operating Manual & Control Standards: https://app.clickup.com/1200410000017269/docs/123rgxu5hvn-335
+- Delivery & Automation Playbooks: https://app.clickup.com/1200410000017269/docs/123rgxu5hvn-355
+- Executive Briefing & Decision Register: https://app.clickup.com/1200410000017269/docs/123rgxu5hvn-375
+
+The hierarchy readback confirms the four operating Spaces and existing Professional Services Space remain. Workspace and Chumbow Lab Space custom-field reads return no fields. Dashboard-specific create/list operators are not exposed; no dashboard was created or misrepresented as a view. No native task-template create operator was exposed. No automation was enabled because end-to-end deduplication, retries and audit logging are not yet proven. Metricool is not exposed as a connected connector in this run.
+
+12 Dec task snapshot: 43 open tasks, 42 unassigned, and seven open tasks with due dates before 12 Dec. The overdue set includes PHP/WordPress security verification (27 Nov), RKC fee decision (30 Nov), Meridian control evidence pack (6 Dec), Hostinger renewal and Google/Notion security verification (8 Dec), Northstar workshop and Meridian data-controls remediation (9 Dec), Pavago and Remote Roles application steps (10 Dec), and VettedAI audition (11 Dec). This list is a current task snapshot; verify status evidence before closing anything.
+
+Notion Operations HQ and the Automation & Integration Register were updated with these verified results. Notion source tasks and Professional Services records remain preserved. No email was sent, no calendar event changed, no CRM record modified, no social content published and no production WordPress content changed.
