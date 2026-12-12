@@ -48,3 +48,9 @@ The approved dashboard and custom-field specification is documented in the Click
 - HubSpot: 82 contacts, 58 companies, 0 deals. A new contact, Constance from Ahrefs (constance.tan@ahrefs.com), was created 11 Dec and remains unclassified pending review. Audit-log permission is unavailable, so the actor cannot be verified. No CRM records changed.
 - WordPress: CMFI Kenya 38 plugins (26 active, 12 inactive), 14 updates available; collactgo.com 17 active plugins, 13 updates available. Wordfence 9.2.0 on CMFI and 9.1.1 on collactgo.com, with 9.2.1 offered on both. No production updates applied.
 - Metricool connector not available. Calendar read-only; no event changes. Gmail/Hostinger drafts saved for review; no email sent. No production website or social publication changes.
+
+## Permission and execution guardrails — 12 December 2026
+
+HubSpot issued an optional-scope notice for the ChatGPT connector requesting Ads data read/view and create/delete/modify permissions. No approval was granted. HubSpot audit-log access is unavailable, so the actor behind the new Ahrefs-sender contact cannot be verified.
+
+ClickUp accepted the initial Docs and task-description writes, then reached its 100/100 daily MCP allowance. The four native Docs and dashboard/field specification page were read back successfully. Final readback of the last task-description updates was blocked by the exhausted allowance; no further ClickUp calls were attempted. Re-read those updated tasks after the allowance resets. Native dashboards, fields, templates and automations remain incomplete as described above.
