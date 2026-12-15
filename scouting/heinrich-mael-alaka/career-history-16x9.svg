@@ -1,10 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
 <defs>
  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080d0c"/><stop offset="1" stop-color="#14251e"/></linearGradient>
+ <linearGradient id="photoShade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#050908" stop-opacity=".88"/><stop offset=".52" stop-color="#07100c" stop-opacity=".76"/><stop offset="1" stop-color="#07100c" stop-opacity=".84"/></linearGradient>
+ <linearGradient id="photoVignette" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#020504" stop-opacity=".42"/><stop offset=".48" stop-color="#020504" stop-opacity=".08"/><stop offset="1" stop-color="#020504" stop-opacity=".62"/></linearGradient>
  <linearGradient id="lime" x2="1"><stop stop-color="#a7e83d"/><stop offset="1" stop-color="#d5ff79"/></linearGradient>
  <filter id="glow"><feGaussianBlur stdDeviation="18"/></filter>
 </defs>
 <rect width="1920" height="1080" fill="url(#bg)"/>
+<image href="https://raw.githubusercontent.com/chumbowlab/chumbowlab/main/scouting/heinrich-mael-alaka/IMG-20261215-WA0015.jpg" x="0" y="0" width="1920" height="1080" preserveAspectRatio="xMidYMid slice"/>
+<rect width="1920" height="1080" fill="url(#photoShade)"/>
+<rect width="1920" height="1080" fill="url(#photoVignette)"/>
 <circle cx="1600" cy="170" r="280" fill="#8bcf32" opacity=".06" filter="url(#glow)"/>
 <path d="M0 900 L1920 600" stroke="#9cda3b" stroke-opacity=".08" stroke-width="2"/>
 <text x="120" y="112" fill="#a8e83c" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="7">CHUMBOW LAB  /  PLAYER SCOUTING</text>
