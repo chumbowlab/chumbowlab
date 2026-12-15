@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img" aria-labelledby="title desc">
+<title id="title">Heinrich Mael Alaka — Player Attributes</title>
+<desc id="desc">Premium Chumbow Lab football scouting graphic showing technical, tactical, physical and mental attributes.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050908"/><stop offset=".52" stop-color="#0b1712"/><stop offset="1" stop-color="#020504"/></linearGradient>
+  <linearGradient id="lime" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d7ff63"/><stop offset="1" stop-color="#8acb24"/></linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#13251b"/><stop offset="1" stop-color="#0a120e"/></linearGradient>
+  <pattern id="grid" width="56" height="56" patternUnits="userSpaceOnUse"><path d="M56 0H0V56" fill="none" stroke="#9be43a" stroke-opacity=".055" stroke-width="1"/></pattern>
+  <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="16"/></filter>
+  <style>
+    .sans{font-family:Arial,Helvetica,sans-serif}
+    .eyebrow{font:700 20px Arial,Helvetica,sans-serif;letter-spacing:5px}
+    .label{font:700 19px Arial,Helvetica,sans-serif;letter-spacing:3px}
+    .heading{font:800 42px Arial,Helvetica,sans-serif;letter-spacing:1px}
+    .item{font:500 29px Arial,Helvetica,sans-serif}
+    .muted{fill:#9eafa4}
+    .white{fill:#f4f7f3}
+    .lime{fill:#b9f34b}
+  </style>
+</defs>
+<rect width="1080" height="1920" fill="url(#bg)"/>
+<rect width="1080" height="1920" fill="url(#grid)"/>
+<path d="M0 0H1080V16H0Z" fill="url(#lime)"/>
+<path d="M820 0L1080 0 1080 480 1010 540 1010 130Z" fill="#7fb92b" opacity=".08"/>
+<circle cx="930" cy="280" r="190" fill="#9de33c" opacity=".08" filter="url(#glow)"/>
+<path d="M70 175H1010" stroke="#b9f34b" stroke-opacity=".5" stroke-width="2"/>
+<text x="78" y="115" class="eyebrow lime">CHUMBOW LAB  /  PLAYER SCOUTING</text>
+<text x="78" y="235" class="sans white" font-size="76" font-weight="800" letter-spacing="-2">PLAYER</text>
+<text x="78" y="320" class="sans lime" font-size="76" font-weight="800" letter-spacing="-2">ATTRIBUTES</text>
+<text x="82" y="382" class="eyebrow muted">HEINRICH MAEL ALAKA</text>
+<rect x="78" y="430" width="924" height="82" rx="8" fill="url(#lime)"/>
+<text x="112" y="482" class="sans" font-size="25" font-weight="800" letter-spacing="2" fill="#101a10">ATTACKING MIDFIELDER</text>
+<text x="965" y="482" class="sans" font-size="20" font-weight="700" text-anchor="end" fill="#1a2814">#10  /  #08</text>
+
+<!-- Technical -->
+<rect x="78" y="575" width="924" height="255" rx="18" fill="url(#panel)" stroke="#9fe43c" stroke-opacity=".55" stroke-width="2"/>
+<rect x="78" y="575" width="12" height="255" rx="6" fill="url(#lime)"/>
+<circle cx="155" cy="655" r="34" fill="#b9f34b" opacity=".12" stroke="#b9f34b" stroke-width="2"/>
+<path d="M138 655l12 12 24-28" fill="none" stroke="#b9f34b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="218" y="650" class="label lime">01  /  TECHNICAL</text>
+<text x="218" y="708" class="heading white">Technique &amp; execution</text>
+<text x="218" y="765" class="item white">Excellent technique  ·  Ball control</text>
+<text x="218" y="808" class="item white">Passing quality  ·  Vision</text>
+
+<!-- Tactical -->
+<rect x="78" y="865" width="924" height="255" rx="18" fill="url(#panel)" stroke="#9fe43c" stroke-opacity=".38" stroke-width="2"/>
+<rect x="78" y="865" width="12" height="255" rx="6" fill="#6f9f32"/>
+<circle cx="155" cy="945" r="34" fill="#b9f34b" opacity=".12" stroke="#b9f34b" stroke-width="2"/>
+<path d="M132 945h46M155 922v46M140 930l30 30M170 930l-30 30" fill="none" stroke="#b9f34b" stroke-width="3" stroke-linecap="round"/>
+<text x="218" y="940" class="label lime">02  /  TACTICAL</text>
+<text x="218" y="998" class="heading white">Game understanding</text>
+<text x="218" y="1055" class="item white">Game intelligence  ·  Transition play</text>
+<text x="218" y="1098" class="item white">Reading the game  ·  Coverage</text>
+
+<!-- Physical -->
+<rect x="78" y="1155" width="924" height="255" rx="18" fill="url(#panel)" stroke="#9fe43c" stroke-opacity=".38" stroke-width="2"/>
+<rect x="78" y="1155" width="12" height="255" rx="6" fill="#6f9f32"/>
+<circle cx="155" cy="1235" r="34" fill="#b9f34b" opacity=".12" stroke="#b9f34b" stroke-width="2"/>
+<path d="M139 1252l15-37 8 20 14-10" fill="none" stroke="#b9f34b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="218" y="1230" class="label lime">03  /  PHYSICAL</text>
+<text x="218" y="1288" class="heading white">Athletic presence</text>
+<text x="218" y="1345" class="item white">Athletic profile</text>
+<text x="218" y="1388" class="item white">Powerful in duels</text>
+
+<!-- Mental -->
+<rect x="78" y="1445" width="924" height="255" rx="18" fill="url(#panel)" stroke="#9fe43c" stroke-opacity=".38" stroke-width="2"/>
+<rect x="78" y="1445" width="12" height="255" rx="6" fill="#6f9f32"/>
+<circle cx="155" cy="1525" r="34" fill="#b9f34b" opacity=".12" stroke="#b9f34b" stroke-width="2"/>
+<path d="M155 1501l7 16 18 3-13 12 3 18-15-9-15 9 3-18-13-12 18-3z" fill="none" stroke="#b9f34b" stroke-width="3" stroke-linejoin="round"/>
+<text x="218" y="1520" class="label lime">04  /  MENTAL</text>
+<text x="218" y="1578" class="heading white">Composure &amp; leadership</text>
+<text x="218" y="1635" class="item white">Calm under pressure</text>
+<text x="218" y="1678" class="item white">Leadership  ·  Match composure</text>
+
+<path d="M78 1750H1002" stroke="#b9f34b" stroke-opacity=".45" stroke-width="2"/>
+<text x="78" y="1810" class="eyebrow white">STade RENARD DE MELONG</text>
+<text x="1002" y="1810" class="eyebrow lime" text-anchor="end">CAMEROON</text>
+<text x="78" y="1860" class="sans muted" font-size="18" letter-spacing="3">TECHNICAL  /  TACTICAL  /  PHYSICAL  /  MENTAL</text>
+<text x="1002" y="1860" class="sans lime" font-size="18" font-weight="700" letter-spacing="3" text-anchor="end">CHUMBOW LAB</text>
+</svg>
