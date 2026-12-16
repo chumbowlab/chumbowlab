@@ -1,76 +1,91 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-labelledby="title desc">
 <title id="title">Heinrich Mael Alaka — Player Attributes — Chumbow Lab</title>
-<desc id="desc">Landscape 16 by 9 football scouting composition. Left half is reserved for the player's speaking video; right half presents technical, tactical, physical and mental attributes.</desc>
+<desc id="desc">Premium 16:9 football scouting card. Left half is a video placeholder for the player's self-introduction. Right half presents technical, tactical, physical and mental attributes.</desc>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050907"/><stop offset=".52" stop-color="#0b1711"/><stop offset="1" stop-color="#020504"/></linearGradient>
- <linearGradient id="lime" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d8ff72"/><stop offset="1" stop-color="#91cf2c"/></linearGradient>
- <linearGradient id="media" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#14251b"/><stop offset="1" stop-color="#050a07"/></linearGradient>
- <linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#15291d"/><stop offset="1" stop-color="#0a120d"/></linearGradient>
- <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#a7e94a" stroke-opacity=".06"/></pattern>
- <filter id="blur"><feGaussianBlur stdDeviation="25"/></filter>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050907"/><stop offset=".55" stop-color="#0c1711"/><stop offset="1" stop-color="#020504"/></linearGradient>
+ <linearGradient id="lime" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#d7ff78"/><stop offset="1" stop-color="#8bcf35"/></linearGradient>
+ <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#15271c"/><stop offset="1" stop-color="#09110c"/></linearGradient>
+ <linearGradient id="video" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#13231a"/><stop offset=".55" stop-color="#09120d"/><stop offset="1" stop-color="#050907"/></linearGradient>
+ <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#a8e94b" stroke-opacity=".055"/></pattern>
+ <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#b9f34b" opacity=".2"/></pattern>
+ <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="28"/></filter>
  <style>
  .sans{font-family:Arial,Helvetica,sans-serif}
- .micro{font:700 17px Arial,Helvetica,sans-serif;letter-spacing:4px}
- .section{font:700 17px Arial,Helvetica,sans-serif;letter-spacing:3px}
- .head{font:800 31px Arial,Helvetica,sans-serif;letter-spacing:.5px}
- .body{font:500 21px Arial,Helvetica,sans-serif}
- .muted{fill:#9aaca0}.white{fill:#f4f7f3}.limeText{fill:#baf34b}
+ .micro{font:700 16px Arial,Helvetica,sans-serif;letter-spacing:3.6px}
+ .eyebrow{font:700 17px Arial,Helvetica,sans-serif;letter-spacing:2.8px}
+ .heading{font:800 43px Arial,Helvetica,sans-serif;letter-spacing:-.8px}
+ .cardTitle{font:800 27px Arial,Helvetica,sans-serif;letter-spacing:.2px}
+ .body{font:500 20px Arial,Helvetica,sans-serif}
+ .muted{fill:#9aaba0}.white{fill:#f4f7f3}.limeText{fill:#baf34b}
  </style>
 </defs>
 <rect width="1920" height="1080" fill="url(#bg)"/>
 <rect width="1920" height="1080" fill="url(#grid)"/>
-<rect width="1920" height="12" fill="url(#lime)"/>
-<!-- left video window: overlay speaking footage in editor -->
-<rect x="54" y="54" width="870" height="972" rx="22" fill="url(#media)" stroke="#9fe43c" stroke-opacity=".5" stroke-width="2"/>
-<circle cx="470" cy="455" r="300" fill="#86c632" opacity=".09" filter="url(#blur)"/>
-<path d="M80 870L895 180M80 990L895 300" stroke="#9ce13c" stroke-opacity=".08" stroke-width="2"/>
-<path d="M95 95H330M95 95V330M883 750V985H648" fill="none" stroke="#baf34b" stroke-opacity=".55" stroke-width="3"/>
-<text x="95" y="980" class="micro muted">PLAYER INTERVIEW / SPEAKING FOOTAGE</text>
-<!-- divider -->
-<rect x="955" y="70" width="3" height="940" fill="#b9f34b" opacity=".55"/>
-<!-- right panel -->
-<text x="1010" y="92" class="micro limeText">CHUMBOW LAB  /  PLAYER SCOUTING</text>
-<text x="1010" y="170" class="sans white" font-size="57" font-weight="800" letter-spacing="-1">PLAYER</text>
-<text x="1212" y="170" class="sans limeText" font-size="57" font-weight="800" letter-spacing="-1">ATTRIBUTES</text>
-<text x="1012" y="211" class="micro muted">HEINRICH MAEL ALAKA  ·  ATTACKING MIDFIELDER</text>
-<rect x="1010" y="242" width="820" height="2" fill="#b9f34b" opacity=".55"/>
+<rect width="1920" height="10" fill="url(#lime)"/>
+<path d="M0 0H28V1080H0Z" fill="#a5e83e" opacity=".9"/>
+<!-- LEFT: interview video placeholder -->
+<rect x="54" y="54" width="852" height="972" rx="22" fill="url(#video)" stroke="#8fcf3b" stroke-opacity=".65" stroke-width="2"/>
+<rect x="70" y="70" width="820" height="940" rx="15" fill="url(#dots)" opacity=".5"/>
+<ellipse cx="478" cy="478" rx="350" ry="280" fill="#8ecb3d" opacity=".08" filter="url(#glow)"/>
+<path d="M100 160L850 910M100 280L730 910" stroke="#baf34b" stroke-opacity=".045" stroke-width="2"/>
+<path d="M90 90H270M90 90V270M870 810V990H690" fill="none" stroke="#baf34b" stroke-opacity=".72" stroke-width="3"/>
+<text x="112" y="145" class="micro limeText">PLAYER INTERVIEW</text>
+<text x="112" y="181" class="eyebrow muted">PERSONAL INTRODUCTION</text>
+<!-- play glyph -->
+<circle cx="480" cy="492" r="74" fill="#07100b" fill-opacity=".58" stroke="#baf34b" stroke-opacity=".85" stroke-width="2"/>
+<path d="M463 452L463 532L527 492Z" fill="#baf34b"/>
+<text x="480" y="625" text-anchor="middle" class="sans white" font-size="25" font-weight="700" letter-spacing="1.2">VIDEO PLACEHOLDER</text>
+<text x="480" y="665" text-anchor="middle" class="sans muted" font-size="18" letter-spacing="1.5">INSERT PLAYER SPEAKING FOOTAGE HERE</text>
+<rect x="112" y="916" width="706" height="1" fill="#baf34b" opacity=".28"/>
+<text x="112" y="958" class="micro muted">HEINRICH MAEL ALAKA</text>
+<text x="848" y="958" text-anchor="end" class="micro limeText">CHUMBOW LAB  /  SCOUTING</text>
 
-<!-- two by two attribute cards -->
-<rect x="1010" y="275" width="392" height="285" rx="16" fill="url(#card)" stroke="#9fe43c" stroke-opacity=".48" stroke-width="2"/>
-<rect x="1010" y="275" width="7" height="285" rx="3" fill="url(#lime)"/>
-<text x="1042" y="322" class="section limeText">01  /  TECHNICAL</text>
-<text x="1042" y="378" class="head white">Technique</text>
-<text x="1042" y="420" class="head white">&amp; execution</text>
-<text x="1042" y="477" class="body white">Excellent technique</text>
-<text x="1042" y="512" class="body white">Ball control · Passing · Vision</text>
+<!-- central split -->
+<rect x="936" y="66" width="2" height="948" fill="#baf34b" opacity=".62"/>
+<rect x="932" y="66" width="10" height="948" fill="#baf34b" opacity=".05"/>
 
-<rect x="1420" y="275" width="410" height="285" rx="16" fill="url(#card)" stroke="#9fe43c" stroke-opacity=".36" stroke-width="2"/>
-<rect x="1420" y="275" width="7" height="285" rx="3" fill="#78aa32"/>
-<text x="1452" y="322" class="section limeText">02  /  TACTICAL</text>
-<text x="1452" y="378" class="head white">Game</text>
-<text x="1452" y="420" class="head white">understanding</text>
-<text x="1452" y="477" class="body white">Game intelligence</text>
-<text x="1452" y="512" class="body white">Transitions · Reading play · Coverage</text>
+<!-- RIGHT: attributes -->
+<text x="990" y="94" class="micro limeText">CHUMBOW LAB  /  PLAYER SCOUTING</text>
+<text x="990" y="164" class="heading white">PLAYER <tspan fill="#baf34b">ATTRIBUTES</tspan></text>
+<text x="992" y="205" class="eyebrow muted">HEINRICH MAEL ALAKA  ·  ATTACKING MIDFIELDER</text>
+<rect x="990" y="232" width="866" height="2" fill="#baf34b" opacity=".52"/>
 
-<rect x="1010" y="585" width="392" height="285" rx="16" fill="url(#card)" stroke="#9fe43c" stroke-opacity=".36" stroke-width="2"/>
-<rect x="1010" y="585" width="7" height="285" rx="3" fill="#78aa32"/>
-<text x="1042" y="632" class="section limeText">03  /  PHYSICAL</text>
-<text x="1042" y="688" class="head white">Athletic</text>
-<text x="1042" y="730" class="head white">presence</text>
-<text x="1042" y="787" class="body white">Athletic profile</text>
-<text x="1042" y="822" class="body white">Powerful in duels</text>
+<!-- technical -->
+<rect x="990" y="266" width="414" height="282" rx="16" fill="url(#panel)" stroke="#9fe43c" stroke-opacity=".45" stroke-width="1.5"/>
+<rect x="990" y="266" width="6" height="282" rx="3" fill="url(#lime)"/>
+<text x="1024" y="310" class="micro limeText">01  /  TECHNICAL</text>
+<text x="1024" y="372" class="cardTitle white">Technique &amp; execution</text>
+<circle cx="1031" cy="420" r="4" fill="#baf34b"/><text x="1048" y="427" class="body white">Excellent technique</text>
+<circle cx="1031" cy="463" r="4" fill="#baf34b"/><text x="1048" y="470" class="body white">Ball control · Passing · Vision</text>
 
-<rect x="1420" y="585" width="410" height="285" rx="16" fill="url(#card)" stroke="#9fe43c" stroke-opacity=".36" stroke-width="2"/>
-<rect x="1420" y="585" width="7" height="285" rx="3" fill="#78aa32"/>
-<text x="1452" y="632" class="section limeText">04  /  MENTAL</text>
-<text x="1452" y="688" class="head white">Composure</text>
-<text x="1452" y="730" class="head white">&amp; leadership</text>
-<text x="1452" y="787" class="body white">Calm under pressure</text>
-<text x="1452" y="822" class="body white">Leadership · Match composure</text>
+<!-- tactical -->
+<rect x="1428" y="266" width="428" height="282" rx="16" fill="url(#panel)" stroke="#9fe43c" stroke-opacity=".34" stroke-width="1.5"/>
+<rect x="1428" y="266" width="6" height="282" rx="3" fill="#83bd37"/>
+<text x="1462" y="310" class="micro limeText">02  /  TACTICAL</text>
+<text x="1462" y="372" class="cardTitle white">Game intelligence</text>
+<circle cx="1469" cy="420" r="4" fill="#baf34b"/><text x="1486" y="427" class="body white">Reads the game well</text>
+<circle cx="1469" cy="463" r="4" fill="#baf34b"/><text x="1486" y="470" class="body white">Transitions · Coverage</text>
 
-<rect x="1010" y="906" width="820" height="76" rx="10" fill="#b9f34b"/>
-<text x="1040" y="953" class="sans" font-size="22" font-weight="800" fill="#111b10" letter-spacing="1">STADE RENARD DE MELONG</text>
-<text x="1800" y="953" class="sans" font-size="18" font-weight="800" fill="#1b2913" text-anchor="end" letter-spacing="2">CAMEROON  ·  #10 / #08</text>
-<text x="1010" y="1035" class="micro muted">TECHNICAL  /  TACTICAL  /  PHYSICAL  /  MENTAL</text>
-<text x="1830" y="1035" class="micro limeText" text-anchor="end">CHUMBOW LAB</text>
+<!-- physical -->
+<rect x="990" y="574" width="414" height="282" rx="16" fill="url(#panel)" stroke="#9fe43c" stroke-opacity=".34" stroke-width="1.5"/>
+<rect x="990" y="574" width="6" height="282" rx="3" fill="#83bd37"/>
+<text x="1024" y="618" class="micro limeText">03  /  PHYSICAL</text>
+<text x="1024" y="680" class="cardTitle white">Athletic presence</text>
+<circle cx="1031" cy="728" r="4" fill="#baf34b"/><text x="1048" y="735" class="body white">Athletic profile</text>
+<circle cx="1031" cy="771" r="4" fill="#baf34b"/><text x="1048" y="778" class="body white">Powerful in duels</text>
+
+<!-- mental -->
+<rect x="1428" y="574" width="428" height="282" rx="16" fill="url(#panel)" stroke="#9fe43c" stroke-opacity=".34" stroke-width="1.5"/>
+<rect x="1428" y="574" width="6" height="282" rx="3" fill="#83bd37"/>
+<text x="1462" y="618" class="micro limeText">04  /  MENTAL</text>
+<text x="1462" y="680" class="cardTitle white">Composure &amp; leadership</text>
+<circle cx="1469" cy="728" r="4" fill="#baf34b"/><text x="1486" y="735" class="body white">Calm under pressure</text>
+<circle cx="1469" cy="771" r="4" fill="#baf34b"/><text x="1486" y="778" class="body white">Leadership · Composure</text>
+
+<!-- footer -->
+<rect x="990" y="890" width="866" height="76" rx="10" fill="#b9f34b"/>
+<text x="1022" y="937" class="sans" font-size="21" font-weight="800" fill="#101a10" letter-spacing="1">STADE RENARD DE MELONG</text>
+<text x="1824" y="937" class="sans" font-size="17" font-weight="800" fill="#1b2913" text-anchor="end" letter-spacing="1.5">CAMEROON  ·  #10 / #08</text>
+<text x="990" y="1010" class="micro muted">TECHNICAL  /  TACTICAL  /  PHYSICAL  /  MENTAL</text>
+<text x="1856" y="1010" class="micro limeText" text-anchor="end">CHUMBOW LAB</text>
 </svg>
