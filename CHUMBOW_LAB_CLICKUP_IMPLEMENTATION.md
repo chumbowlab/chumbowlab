@@ -105,3 +105,44 @@ Jetpack activity logs show 13 plugin updates on each production site, all attrib
 - Event-driven sync remains unconfigured. The automation event-source discovery endpoint returned NOT_FOUND, and no complete deduplication/retry/audit test is available. Scheduled briefings remain review workflows, not real-time synchronization. Lovable knowledge remains at 9,962/10,000 characters and was left unchanged to avoid truncation.
 
 No production WordPress content/settings, CRM records, social posts, Notion source task records, calendar events or email messages were changed. No emails were sent.
+
+
+## 19 December 2026 — full platform audit and implementation follow-through
+
+### ClickUp state and task control
+- The daily write allowance was available during this run: seven existing task statuses were updated to Waiting / Blocked, the Francis Mlelwa task was already Waiting / Blocked, and two new non-duplicate tasks were created and read back.
+- Post-write snapshot: 46 open tasks, 44 unassigned, 12 overdue and one due today (Northstar patient access redesign). No owner or due date was invented.
+- New task: Refresh CMFI Kenya homepage and Sermons page to the latest verified 13 December message — https://app.clickup.com/t/123rgxuf5t3.
+- New task: Integrate verified Heinrich Alaka scouting case study into Chumbow Lab portfolio — https://app.clickup.com/t/123rgxuf5t4.
+- Seven status changes reflect real blockers: full backup/restore and Hostinger hPanel, PHP/Core verification, Wordfence auto-upgrade verification, RKC decision and document submission, Hostinger Agent Plus renewal, and Google/Notion security authorisation. Francis's reply was already sent; leadership referral remains outstanding.
+- Notion HQ Tasks remains 55 records (38 Not started, 4 In Progress, 13 Done). 35 active tasks remain migrated; seven ambiguous/unlinked playbook ideas remain in Notion. All Notion source records and the existing Professional Services Space remain preserved.
+
+### WordPress / CMFI Kenya
+- Current CMFI inventory: 39 plugins (26 active, 13 inactive), eight active updates and one inactive BuddyPress update. collactgo.com: 17 active plugins, eight updates.
+- CMFI Wordfence is 9.2.1; Popup Maker is inactive at 1.25.0, outside the advisory's affected 1.17.1–1.24.0 range.
+- Homepage still labels the 13 Dec message as “THIS SUNDAY'S MESSAGE” on 19 Dec. Sermons page says “FEATURED SERMON · 6 DECEMBER 2026” while its lead image is from 13 Dec. The 13 Dec sermon is https://cmfikenya.com/crowns-rewards-and-the-christian-race/. The 18 Dec article is a related article, not a new Sunday sermon.
+- Events page contains no Crowns Day promotion; the Crowns Day Announcement plugin is inactive.
+- No full files-and-database backup/restore path is verified for both sites. Hostinger hPanel is not connected; Jetpack Backup did not expose a plan. No production edits or plugin updates were applied.
+- General settings show public registration enabled with Subscriber as default; admin email is paulchumbow57@gmail.com while SMTP sender is admin@cmfikenya.com. GTranslate is inactive. FluentSMTP and form 245 have not had an end-to-end test.
+
+### SEO and analytics
+- CMFI OpenSEO: 50 pages, 29 findings (18 long titles, 10 long meta descriptions, one page-limit warning; 277 URLs not crawled).
+- collactgo.com: 50 pages, 200 findings (48 missing H1, 48 thin content, 48 duplicate content, 47 short meta descriptions, six long titles, one long description, one slow response, one page-limit warning; 248 URLs not crawled). The older one-page 503 finding is historical; the latest audit did not report a site-wide server error.
+- Chumbow Lab portfolio: 30 pages, 23 findings (13 long titles, six long meta descriptions, one thin /blog page, two canonicalized contact variants and one heading-order issue).
+- OpenSEO Search Console and Analytics integrations are not connected for these projects.
+- Lovable analytics (21 Nov–19 Dec): 106 visitors, 233 pageviews, 2.2 pageviews per visit; latest seven days: five visitors and five pageviews. Lovable project status is needs_attention / out_of_credits; no portfolio code or deployment was changed.
+
+### Football scouting assets
+- Four GitHub SVG assets were corrected and fetched back successfully: landscape and vertical player-attributes cards now use confirmed role, club, height, weight and experience details and explicitly state that match statistics/independent ratings were not supplied. Career-history and recruitment-contact footers no longer show the unverified CHUMBOWLAB.COM domain.
+- The public Lovable portfolio has no scouting route/reference. Integration remains blocked by Lovable credits. The recruitment contact card still contains player contact details; verify player consent before wider distribution.
+
+### Other connected systems
+- Asana: nine assigned operating tasks; six overdue, one due today and two future. Profile, case-study and timezone work remains open.
+- Trello: nine private boards exist with overlapping executive/project/career structures; Executive Office last activity is 7 Dec. No Trello cards or boards were changed.
+- Upwork: identity verified, 17 Connects (13 free, 4 paid), zero active contracts and zero invitations. No proposals submitted in this review.
+- HubSpot CONTACT, COMPANY and DEAL read/write access is available; no CRM records changed and current record counts were not refreshed in this pass. Metricool connector remains unavailable.
+
+### Implementation limitations and safety
+- Four native ClickUp Docs were previously verified. Attempts to append the current audit to all four Docs returned Access denied; no Doc update is claimed.
+- Native dashboard creation remains unavailable; custom fields remain blocked by FIELD_073; no native templates or event-driven automations were enabled.
+- No email was sent, no calendar event changed, no CRM record changed, no social post published, and no production WordPress content/settings were changed.
