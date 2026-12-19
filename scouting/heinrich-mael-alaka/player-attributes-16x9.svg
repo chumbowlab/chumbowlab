@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-labelledby="title desc">
-<title id="title">Heinrich Mael Alaka — Player Attributes — Chumbow Lab</title>
-<desc id="desc">Premium 16:9 football scouting card. Left half is a video placeholder for the player's self-introduction. Right half presents technical, tactical, physical and mental attributes.</desc>
+<title id="title">Heinrich Mael Alaka — Verified Player Profile — Chumbow Lab</title>
+<desc id="desc">Premium 16:9 football scouting card. Left half is a video placeholder for the player's self-introduction. Right half presents confirmed profile details; no verified match statistics or independent attribute ratings have been supplied.</desc>
 <defs>
  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050907"/><stop offset=".55" stop-color="#0c1711"/><stop offset="1" stop-color="#020504"/></linearGradient>
  <linearGradient id="lime" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#d7ff78"/><stop offset="1" stop-color="#8bcf35"/></linearGradient>
@@ -46,46 +46,46 @@
 
 <!-- RIGHT: attributes -->
 <text x="990" y="94" class="micro limeText">CHUMBOW LAB  /  PLAYER SCOUTING</text>
-<text x="990" y="164" class="heading white">PLAYER <tspan fill="#baf34b">ATTRIBUTES</tspan></text>
+<text x="990" y="164" class="heading white">PLAYER <tspan fill="#baf34b">PROFILE</tspan></text>
 <text x="992" y="205" class="eyebrow muted">HEINRICH MAEL ALAKA  ·  ATTACKING MIDFIELDER</text>
 <rect x="990" y="232" width="866" height="2" fill="#baf34b" opacity=".52"/>
 
 <!-- technical -->
 <rect x="990" y="266" width="414" height="282" rx="16" fill="url(#panel)" stroke="#9fe43c" stroke-opacity=".45" stroke-width="1.5"/>
 <rect x="990" y="266" width="6" height="282" rx="3" fill="url(#lime)"/>
-<text x="1024" y="310" class="micro limeText">01  /  TECHNICAL</text>
-<text x="1024" y="372" class="cardTitle white">Technique &amp; execution</text>
-<circle cx="1031" cy="420" r="4" fill="#baf34b"/><text x="1048" y="427" class="body white">Excellent technique</text>
-<circle cx="1031" cy="463" r="4" fill="#baf34b"/><text x="1048" y="470" class="body white">Ball control · Passing · Vision</text>
+<text x="1024" y="310" class="micro limeText">01  /  ROLE</text>
+<text x="1024" y="372" class="cardTitle white">Playing position</text>
+<circle cx="1031" cy="420" r="4" fill="#baf34b"/><text x="1048" y="427" class="body white">Attacking midfielder</text>
+<circle cx="1031" cy="463" r="4" fill="#baf34b"/><text x="1048" y="470" class="body white">Secondary striker · Both feet</text>
 
 <!-- tactical -->
 <rect x="1428" y="266" width="428" height="282" rx="16" fill="url(#panel)" stroke="#9fe43c" stroke-opacity=".34" stroke-width="1.5"/>
 <rect x="1428" y="266" width="6" height="282" rx="3" fill="#83bd37"/>
-<text x="1462" y="310" class="micro limeText">02  /  TACTICAL</text>
-<text x="1462" y="372" class="cardTitle white">Game intelligence</text>
-<circle cx="1469" cy="420" r="4" fill="#baf34b"/><text x="1486" y="427" class="body white">Reads the game well</text>
-<circle cx="1469" cy="463" r="4" fill="#baf34b"/><text x="1486" y="470" class="body white">Transitions · Coverage</text>
+<text x="1462" y="310" class="micro limeText">02  /  CLUB</text>
+<text x="1462" y="372" class="cardTitle white">Current club</text>
+<circle cx="1469" cy="420" r="4" fill="#baf34b"/><text x="1486" y="427" class="body white">Stade Renard de Melong</text>
+<circle cx="1469" cy="463" r="4" fill="#baf34b"/><text x="1486" y="470" class="body white">Cameroon · Shirt #10 / #08</text>
 
 <!-- physical -->
 <rect x="990" y="574" width="414" height="282" rx="16" fill="url(#panel)" stroke="#9fe43c" stroke-opacity=".34" stroke-width="1.5"/>
 <rect x="990" y="574" width="6" height="282" rx="3" fill="#83bd37"/>
 <text x="1024" y="618" class="micro limeText">03  /  PHYSICAL</text>
-<text x="1024" y="680" class="cardTitle white">Athletic presence</text>
-<circle cx="1031" cy="728" r="4" fill="#baf34b"/><text x="1048" y="735" class="body white">Athletic profile</text>
-<circle cx="1031" cy="771" r="4" fill="#baf34b"/><text x="1048" y="778" class="body white">Powerful in duels</text>
+<text x="1024" y="680" class="cardTitle white">Physical profile</text>
+<circle cx="1031" cy="728" r="4" fill="#baf34b"/><text x="1048" y="735" class="body white">Height: 1.86 m</text>
+<circle cx="1031" cy="771" r="4" fill="#baf34b"/><text x="1048" y="778" class="body white">Weight: 77 kg</text>
 
 <!-- mental -->
 <rect x="1428" y="574" width="428" height="282" rx="16" fill="url(#panel)" stroke="#9fe43c" stroke-opacity=".34" stroke-width="1.5"/>
 <rect x="1428" y="574" width="6" height="282" rx="3" fill="#83bd37"/>
-<text x="1462" y="618" class="micro limeText">04  /  MENTAL</text>
-<text x="1462" y="680" class="cardTitle white">Composure &amp; leadership</text>
-<circle cx="1469" cy="728" r="4" fill="#baf34b"/><text x="1486" y="735" class="body white">Calm under pressure</text>
-<circle cx="1469" cy="771" r="4" fill="#baf34b"/><text x="1486" y="778" class="body white">Leadership · Composure</text>
+<text x="1462" y="618" class="micro limeText">04  /  EXPERIENCE</text>
+<text x="1462" y="680" class="cardTitle white">Career experience</text>
+<circle cx="1469" cy="728" r="4" fill="#baf34b"/><text x="1486" y="735" class="body white">7 years professional football</text>
+<circle cx="1469" cy="771" r="4" fill="#baf34b"/><text x="1486" y="778" class="body white">Match statistics not supplied</text>
 
 <!-- footer -->
 <rect x="990" y="890" width="866" height="76" rx="10" fill="#b9f34b"/>
 <text x="1022" y="937" class="sans" font-size="21" font-weight="800" fill="#101a10" letter-spacing="1">STADE RENARD DE MELONG</text>
 <text x="1824" y="937" class="sans" font-size="17" font-weight="800" fill="#1b2913" text-anchor="end" letter-spacing="1.5">CAMEROON  ·  #10 / #08</text>
-<text x="990" y="1010" class="micro muted">TECHNICAL  /  TACTICAL  /  PHYSICAL  /  MENTAL</text>
+<text x="990" y="1010" class="micro muted">ROLE  /  CLUB  /  PHYSICAL  /  EXPERIENCE</text>
 <text x="1856" y="1010" class="micro limeText" text-anchor="end">CHUMBOW LAB</text>
 </svg>
