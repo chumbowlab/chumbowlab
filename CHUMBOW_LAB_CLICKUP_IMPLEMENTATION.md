@@ -146,3 +146,16 @@ No production WordPress content/settings, CRM records, social posts, Notion sour
 - Four native ClickUp Docs were previously verified. Attempts to append the current audit to all four Docs returned Access denied; no Doc update is claimed.
 - Native dashboard creation remains unavailable; custom fields remain blocked by FIELD_073; no native templates or event-driven automations were enabled.
 - No email was sent, no calendar event changed, no CRM record changed, no social post published, and no production WordPress content/settings were changed.
+
+
+## 19 December 2026 — final reconciliation after additional platform checks
+
+- Final ClickUp snapshot after four new task creations: 48 open tasks, 46 unassigned, 12 overdue and one due today. Four new non-duplicate tasks track (1) CMFI homepage/Sermons page date mismatch, (2) Heinrich Alaka scouting portfolio integration, (3) Collactgo Featured Catalog image-only filtering, and (4) CMFI English/Swahili support.
+- ClickUp daily MCP limit reached 100/100 during the final readback; connector reported retry after approximately 23h52. No further ClickUp calls were made. Final readback of all newly created tasks and remaining flagship writes are queued.
+- Attempts to append this audit to the four existing native ClickUp Docs returned Access denied. Existing Docs remain previously verified; no document update is claimed.
+- Collactgo homepage Featured Catalog uses a latest-eight-products shortcode, not an image-only query. The separate New Arrivals section uses the same shortcode and must remain unchanged. Product-query response does not expose image metadata; WordPress code deployment is unavailable for the current site. No product records or production page content were changed.
+- CMFI GTranslate is inactive and the site language is en_GB; English/Swahili coverage is not verified. A task now tracks a human-reviewed bilingual experience. No automatic translation was enabled.
+- HubSpot current read-only snapshot: 89 contacts, 63 companies and zero deals. Newest records include apparent vendor/newsletter senders (Microsoft Azure, LinkedIn, Adobe, Zapier and Google Business Profile); this is an unconfirmed classification. No CRM records changed.
+- Asana notes updated with portfolio analytics, Upwork status, CMFI case-study status, portrait audit and calendar/timezone evidence; no Asana task was marked complete because acceptance criteria remain open.
+- Trello inventory: nine private boards with overlapping executive/project/career structures; Executive Office last activity 7 Dec. No board/card changed. Upwork: identity verified, 17 Connects (13 free, 4 paid), zero active contracts and zero invitations; no proposals submitted.
+- No email sent, no calendar event changed, no CRM record changed, no social post published and no production WordPress content/settings changed.
