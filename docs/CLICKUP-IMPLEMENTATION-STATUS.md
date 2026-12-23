@@ -43,3 +43,15 @@ This note records the current state of the Chumbow Lab executive operating archi
 No production WordPress content or settings were changed, no social content was published, no CRM records were modified, no calendar events were changed, and no email was sent during this review. A Gmail reply draft is saved for review only.
 
 A public case study should use only reviewed screenshots and non-confidential evidence, and should not describe unsupported dashboards, custom fields or live synchronization as completed.
+
+
+## Verified checkpoint — 23 December 2026
+
+- ClickUp access succeeded. Five Spaces remain, including Professional Services. Workspace snapshot: 48 open tasks; 46 unassigned; 13 overdue; no open tasks due 23–30 December.
+- Prior migration baseline remains 35 active Notion HQ task matches; seven unlinked/undated ideas remain deferred. No duplicates created.
+- Four existing native Docs remain the last verified Docs set. No new Docs created. Dashboard create/list operations are not exposed in the enabled ClickUp catalogue. Workspace custom fields are empty and the prior FIELD_073 entitlement restriction remains unresolved. No templates or automations enabled; no tested event-driven sync.
+- Popup Maker vendor advisory dated 16 Dec 2026: Core 1.17.1–1.24.0 affected; Core 1.25.0+ removed the compromised notice feed. CMFI inventory shows Core 1.25.0 installed but inactive; collactgo.com has no Popup Maker. Historical exposure cannot be determined from current inventory. Evidence comment added to https://app.clickup.com/t/123rgxuedjt.
+- WordPress: CMFI Kenya 387 monthly views, 21 posts, 52 pages, 26 active plugins, 17 updates; collactgo.com 14 monthly views, 20 posts, 24 pages, 17 active plugins, 10 updates. Both report healthy. No production changes.
+- Calendar: recurring work blocks only for 23–30 Dec; no external appointments. No event changes.
+- HubSpot optional-scope notification received 22 Dec; no permissions approved and no CRM records modified. Metricool has no direct connector. Lovable project remains published but agent needs_attention / out_of_credits; no code or deployment changes.
+- Gmail and Hostinger Mail were read-only during this checkpoint; no outbound messages or mailbox mutations.
