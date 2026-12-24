@@ -55,3 +55,19 @@ A public case study should use only reviewed screenshots and non-confidential ev
 - Calendar: recurring work blocks only for 23–30 Dec; no external appointments. No event changes.
 - HubSpot optional-scope notification received 22 Dec; no permissions approved and no CRM records modified. Metricool has no direct connector. Lovable project remains published but agent needs_attention / out_of_credits; no code or deployment changes.
 - Gmail and Hostinger Mail were read-only during this checkpoint; no outbound messages or mailbox mutations.
+
+
+## Verified daily checkpoint — 24 December 2026
+
+- ClickUp access check succeeded. Five Spaces are present, including Professional Services. The workspace contains 48 open tasks; 46 have no assignee. Thirteen open tasks have past due dates; no open task is due 24–31 December. Workspace custom-field inventory is empty.
+- Notion HQ Tasks contains 55 rows: 13 Done, 4 In progress and 38 Not started. Eight open Notion rows have past due dates, 20 are marked Blocked, and none has an Assignee. The previously verified 35 active exact-title matches in ClickUp remain the migration baseline; seven unlinked/undated playbook ideas remain deferred. Source records are preserved.
+- Four existing native ClickUp Docs and their current pages were read back. The existing Professional Services Space remains intact. The enabled ClickUp operator catalogue has no dashboard model/create/list operation; view creation is not a substitute for a dashboard. Workspace custom fields remain unavailable/empty; the previous FIELD_073 plan restriction remains unresolved. No templates were created.
+- ClickUp automation catalogue includes Notion page-created/page-updated triggers, but a complete sync with reliable idempotency/deduplication, retry policy and audit logging was not established. No automation was enabled. Scheduled AI reviews remain scheduled reports, not real-time sync.
+- Google Calendar owner access is confirmed. 24–31 Dec shows recurring personal work blocks; no external appointment was identified. No calendar changes.
+- Gmail connector search/profile failed because the connected-account selector rejected the request (link_id must identify an eligible account). Hostinger Mail admin@cmfikenya.com is available; recent inbox includes Wordfence Q3 threat report (22 Dec) and a prayer request (21 Dec). No mail sent, moved, deleted or marked read; no new reply draft created.
+- WordPress live inventory: CMFI Kenya 351 monthly views, 21 posts, 52 pages, 26 active plugins, 39 total plugins and 19 updates available; Collactgo 15 monthly views, 20 posts, 24 pages, 17 active plugins and 10 updates. Both report healthy. No production changes.
+- HubSpot read-only totals: 93 contacts, 64 companies, 0 deals (previous verified baseline 92/63/0). No CRM records modified. Metricool has no connector in the available tool set.
+- GitHub repository access is available. Lovable project knowledge is available and was refreshed with this checkpoint. No code deployment or production publishing.
+- Public check: Kenya's Directorate of Immigration page says visitor-pass extension is submitted through eFNS and generates Form 22, with maximum extension up to six months; it states no fee, while the linked eFNS service page lists USD 50 processing and USD 200 overstay fees. Confirm case-specific fees directly before payment.
+
+No emails were sent, no calendar events changed, no CRM records changed, no social content published, no production website content/settings changed, and no source records deleted or archived.
