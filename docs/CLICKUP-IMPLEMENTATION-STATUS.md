@@ -71,3 +71,16 @@ A public case study should use only reviewed screenshots and non-confidential ev
 - Public check: Kenya's Directorate of Immigration page says visitor-pass extension is submitted through eFNS and generates Form 22, with maximum extension up to six months; it states no fee, while the linked eFNS service page lists USD 50 processing and USD 200 overstay fees. Confirm case-specific fees directly before payment.
 
 No emails were sent, no calendar events changed, no CRM records changed, no social content published, no production website content/settings changed, and no source records deleted or archived.
+
+
+## Verified platform checkpoint — 25 December 2026
+
+- ClickUp access check succeeded. Live workspace readback: 48 open tasks, 46 unassigned, 13 overdue, 15 waiting/blocked; one open task is due 1 January 2027. All 13 overdue tasks are unassigned.
+- Notion HQ Tasks: 55 rows, 42 active; 35 active records already have exact-title ClickUp matches. Seven unmatched records are unlinked and undated playbook ideas and remain deferred. Notion source records are preserved. Two existing ClickUp task descriptions were corrected to include exact Notion source-page URLs where the source-link property was blank; no duplicate tasks were created.
+- Five existing native ClickUp Doc pages were updated and read back. The Professional Services Space and existing client records remain unchanged.
+- Native dashboard create/list operations remain unavailable in the enabled catalogue. Existing pinned list views are not dashboards. The approved custom-field schema remains documented but uncreated after the prior FIELD_073 plan-entitlement response. No retry was made.
+- Notion database-created/page-updated triggers and a ClickUp task.create_task action are visible. The native flow does not establish idempotency/deduplication, bounded retries and an audit log; no event-driven sync was created. Scheduled AI reviews are not real-time sync.
+- Gmail Primary and Business accounts are accessible. A reply draft was saved for the 23 December RKC document request; no email was sent. Hostinger Mail remains read-only; existing drafts were preserved.
+- WordPress live plugin inventory: CMFI 26 active plugins / 19 updates; Collactgo 17 active / 10 updates. No production changes. HubSpot read-only totals: 93 contacts, 64 companies, 0 deals; no CRM changes. Metricool has no direct connector available in this run.
+- Official Kenyan eTA guidance lists Cameroon among African nationalities exempt from eTA for up to 60 days. This does not establish an individual admission expiry; written Immigration confirmation remains necessary.
+- No calendar event changed, no social content published, no CRM record modified and no production website changed.
