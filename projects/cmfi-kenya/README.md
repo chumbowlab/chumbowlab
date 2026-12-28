@@ -98,3 +98,21 @@ The live website is the reference for the current public experience. Features an
 
 **Paul Chumbow** · Chumbow Lab — *Turning Ideas Into Systems That Work.*  
 *Nairobi, Kenya*
+
+
+## Verified delivery update — 28 December 2026
+
+The live site received a year-end content and event update on 28 December 2026:
+
+- Published the 27 December Sunday sermon summary, **Come to Jesus — The Water of Life**, based on John 7:37–39, John 4:7–14, 2 Corinthians 6:2, Luke 23:34 and Titus 2:11–12.
+- Updated the homepage featured-message section to the 27 December sermon and its published summary.
+- Scheduled three related articles for 29, 30 and 31 December 2026 at 09:00 EAT, covering the living water in Christ, the urgency of salvation and a year-end spiritual retreat.
+- Updated the Events page with the official New Year Crossover 2027 poster and confirmed Nairobi event details: Thursday, 31 December 2026, 9:00 p.m. until dawn, CMFI Church, Amboseli Road, Lavington, Nairobi. Enquiries: 0722 681 743, 0724 455 478 and 0725 945 492.
+- Replaced the expired event notice with one responsive site-wide crossover popup. The separate weekly sermon popup plugin was deactivated so the crossover remains the only promotional popup.
+- Added the supplied 27 December service photographs to the relevant sermon content.
+
+### Current operations and quality controls
+
+The website remains a live production WordPress installation on Hostinger. Public cache purge and desktop/mobile verification are still outstanding. A fresh full files-and-database backup and tested restore path must be confirmed before broad plugin updates. The current plugin inventory shows available updates; this case study does not claim that they have been applied. SMTP/form delivery, mobile/member-area journeys, bilingual content and current security scan results remain subject to verification.
+
+This is a public project summary only. It intentionally excludes private ministry correspondence, contact lists, member information, credentials, security codes, hosting configuration and internal operational records. The production website remains the source of truth for the current visitor experience.
