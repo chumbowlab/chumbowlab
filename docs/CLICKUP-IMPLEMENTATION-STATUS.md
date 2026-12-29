@@ -128,3 +128,19 @@ No emails were sent, no calendar events changed, no CRM records changed, no soci
 - WordPress live Stats (28 Dec): CMFI Kenya 301 views rolling 30 days / 41 rolling 7 days; Collactgo 12 / 3. Plugin inventory: CMFI has 20 available updates, Collactgo 10. Wordfence 9.2.1 is active on CMFI with no Wordfence update currently offered. No backups were tested and no production changes were made.
 - HubSpot connection is accessible but account onboarding is incomplete; no CRM records changed. Metricool has no direct connector in this workspace. GitHub repo chumbowlab/chumbowlab is accessible. Lovable project Paulchumbow254 is published; knowledge remains subject to the 10,000-character limit.
 - No email was sent, no calendar event changed, no CRM record changed, no social post published, no production WordPress content/settings changed, and no source record deleted or archived.
+
+
+## Verified checkpoint — 29 December 2026
+
+- Read-only ClickUp reconciliation on 29 Dec returned 49 task records: 47 open and 2 completed. Of the open tasks, 46 have no assignee. Thirteen open tasks are overdue; Meridian Capital Partners is the only open task due within the next seven days (1 Jan 2027).
+- Two ClickUp tasks now show completed status: the CMFI Kenya homepage/Sermons refresh for the 27 Dec 2026 message, and confirmation of CMFI December event details. No assumptions were made about other delivery outcomes.
+- Notion HQ Tasks was queried directly: 55 total records, 42 active, 38 not started, 4 in progress and 20 marked blocked. The established 35 exact-title ClickUp matches remain the migration baseline; seven unlinked playbook ideas remain deferred. Notion source records were preserved.
+- WordPress connected-site inventory (read-only): CMFI Kenya reports 293 monthly views, 25 active plugins and healthy status; collactgo.com reports 12 monthly views, 17 active plugins and healthy status. These inventory metrics do not verify available updates or backup restorability.
+- HubSpot account onboarding is incomplete. GitHub repository access is available. No direct Metricool connector was present in this run.
+- ClickUp native dashboards, custom fields, templates, automations and further migration verification remain outstanding. The ClickUp connector reached its daily MCP limit (100/100; retry-after approximately 13 minutes) during this run. No further ClickUp writes were attempted. The five existing Spaces, including Professional Services, remain preserved.
+- No event-driven synchronization was configured or verified. A production-grade trigger/action with deduplication, retries and audit logging remains unproven; scheduled reviews are not real-time sync.
+- Calendar returned 63 recurring work-block instances for 29 Dec 2026–4 Jan 2027; no external appointment appeared in the returned events. No events changed.
+- Existing Gmail drafts to Robert Kennedy College and Pavago were confirmed. No duplicate drafts were created and no email was sent.
+- Public-source review on 29 Dec reconfirmed Pendekezo Letu Finance & Administration Assistant closing 29 Dec 2026 (close of business) and Saferworld Regional Operations Officer closing 4 Jan 2027. Immigration's official visitor-pass extension pages show conflicting fee information (Directorate page says no charge; eFNS information lists USD 50 processing and USD 200 overstay); written confirmation is required before relying on either amount.
+
+No production WordPress content/settings, CRM records, social posts, or calendar events were changed. No source records were deleted or archived.
