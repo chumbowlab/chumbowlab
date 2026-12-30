@@ -144,3 +144,11 @@ No emails were sent, no calendar events changed, no CRM records changed, no soci
 - Public-source review on 29 Dec reconfirmed Pendekezo Letu Finance & Administration Assistant closing 29 Dec 2026 (close of business) and Saferworld Regional Operations Officer closing 4 Jan 2027. Immigration's official visitor-pass extension pages show conflicting fee information (Directorate page says no charge; eFNS information lists USD 50 processing and USD 200 overstay); written confirmation is required before relying on either amount.
 
 No production WordPress content/settings, CRM records, social posts, or calendar events were changed. No source records were deleted or archived.
+
+## Verified capability checkpoint — 30 December 2026
+
+- ClickUp daily quota reset and workspace reads succeeded. Existing Notion migration baseline remains 35 active exact-title matches; seven unlinked/undated ideas remain deferred. Notion originals and the Professional Services Space remain preserved. No duplicate tasks were created.
+- The four existing native ClickUp Docs remain the master documentation set; their executive briefing, executive operating system, dashboard specification, operating standards and delivery/automation playbook pages received a verified checkpoint.
+- Current ClickUp automation catalog exposes Notion page-created and page-updated triggers and a task.create_task action. It does not establish a verified idempotency/deduplication key, bounded retry policy and audit log. No event-driven sync was enabled.
+- Native dashboard and task-template create/list operators are not exposed. Workspace and Chumbow Lab Space custom-field inventories remain empty; the prior FIELD_073 plan-entitlement restriction remains unresolved. No fields, dashboards, templates or automations are claimed as complete.
+- No production WordPress, CRM, social publication, calendar, outbound email or source-record mutations were made.
