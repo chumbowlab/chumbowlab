@@ -152,3 +152,29 @@ No production WordPress content/settings, CRM records, social posts, or calendar
 - Current ClickUp automation catalog exposes Notion page-created and page-updated triggers and a task.create_task action. It does not establish a verified idempotency/deduplication key, bounded retry policy and audit log. No event-driven sync was enabled.
 - Native dashboard and task-template create/list operators are not exposed. Workspace and Chumbow Lab Space custom-field inventories remain empty; the prior FIELD_073 plan-entitlement restriction remains unresolved. No fields, dashboards, templates or automations are claimed as complete.
 - No production WordPress, CRM, social publication, calendar, outbound email or source-record mutations were made.
+
+
+## Verified 2027 digital ecosystem checkpoint — 1 January 2027
+
+### Confirmed implementation
+
+- CMFI Kenya footer copyright updated to 1994–2027. The existing custom footer layout, contact links and WhatsApp control were preserved and the saved template was read back.
+- Collactgo footer copyright updated to 2027 for the separate AUSSIE VAPES OZ brand; no product, regulatory or commercial content was changed.
+- CMFI Kenya has a published 2027 New Year sermon. Existing scheduled posts for 1–3 January were preserved. New non-duplicate articles are scheduled daily at 09:00 Africa/Nairobi through 10 January 2027: growth in Christ (4 Jan), prayer (5 Jan), Bible reading (6 Jan), Kenya 2027 elections and Christianity (7 Jan, non-partisan), Christian family (8 Jan), stewardship (9 Jan), Christian unity (10 Jan).
+- GitHub profile README updated with a 2027 professional-focus section. Commit: 3b86a6f214b589cc9c4609a9622100a1282d0004.
+- Notion Operations HQ and Integration Register updated with 2027 transformation status, content schedule and platform controls.
+- ClickUp Operating Standards, Executive Office Daily Briefing and Decisions, and Delivery and Automation Playbooks received appended 2027 baseline sections. Existing pages were preserved.
+- Five existing ClickUp tasks received evidence comments: ecosystem audit, WordPress backup gate, Lovable queue, Metricool/social connection and WordPress/PHP security verification.
+- Lovable project knowledge refreshed and read back. The public portfolio code was not changed: the project agent remains needs_attention / out_of_credits and the last confirmed published commit remains 4ccb0478a46159aa236d4d1d5966f2c99b97016d.
+
+### Outstanding / blocked
+
+- Native ClickUp dashboards and task templates remain unavailable through the exposed operator catalogue; custom fields remain blocked by the FIELD_073 plan entitlement. Do not mislabel ordinary views as dashboards.
+- Event-driven Notion-to-ClickUp sync remains disabled because end-to-end deduplication, retries and audit logging are not verified.
+- Metricool has no verified connected social network; no social posts were scheduled or published.
+- WordPress plugin updates remain blocked pending a fresh restorable backup and rollback verification. The connected service could not provision a CMFI Kenya staging site because hosting features are not active.
+- HubSpot CRM records, calendar events and mailbox labels/records were not modified. No messages were sent in this implementation checkpoint.
+
+### Editorial and content safety
+
+The Kenya 2027 elections article is non-partisan, educational and source-linked. It does not endorse any candidate, party or coalition. Electoral information must be verified against IEBC or other primary sources. Historical records, employment dates and project dates remain unchanged.
