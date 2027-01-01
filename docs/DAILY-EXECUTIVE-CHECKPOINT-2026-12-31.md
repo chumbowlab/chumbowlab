@@ -44,3 +44,14 @@ This checkpoint records verified, non-sensitive operating facts. It does not exp
 
 Kenya's official eTA guidance lists Cameroon among African nationalities exempt from eTA for stays not exceeding 60 days. This is not confirmation of any individual's admission expiry or permission to work. The Directorate's visitor-pass extension page says an extension may be granted up to six months and the service attracts no charges. Obtain written confirmation of the individual's current admission status and any work-authorisation requirement.
 
+
+
+## Daily executive review — 1 January 2027
+
+- ClickUp: 49 records, 47 open, 13 overdue and 45 open tasks unassigned. One open due-soon item is Meridian Capital Partners, due 1 January, at risk and unassigned. No ownership or deadline changes were inferred.
+- Notion: existing HQ Tasks baseline remains 55 rows / 42 active, with 35 existing exact active ClickUp matches and seven unlinked/undated ideas deferred. Source records and Professional Services Space remain preserved; no duplicate migration.
+- ClickUp implementation: dashboard model/create operators are absent from the current operator catalogue; workspace custom fields remain empty. Existing native Docs/playbooks remain the baseline. Notion triggers and task-create action exist, but safe deduplication, retries and audit logging are unverified, so no automation is enabled.
+- WordPress live inventory: CMFI 25 active plugins / 17 updates; Collactgo 17 active / 10 updates. Both report healthy status; Wordfence 9.2.1 active with no update flagged. Jetpack Stats: CMFI 352 rolling 30-day / 76 rolling 7-day views; Collactgo 16 / 5. PHP/Core patch levels and fresh restorable backups remain unverified. No production changes.
+- New public vacancy findings: M365Connect Executive Assistant — AI & Business Operations (remote Kenya; listed deadline 19 January), Sauti Contact Center Executive Operations Assistant (remote Kenya; listed deadline 28 January), and Athena Executive Assistant (Workday listing; deadline unconfirmed). Saferworld employer application page currently says the vacancy is no longer available despite third-party deadlines; do not treat it as open.
+- Kenya official visitor-pass extension guidance: extension may be granted up to six months and service attracts no charge. This does not verify the user's current admission validity or work authorisation.
+- No email sent, calendar event changed, CRM record changed, social post published, production website content edited, or source record deleted/archived.
