@@ -166,3 +166,22 @@ Need dependable executive support, clearer operations or practical website suppo
 ---
 
 <p align="center"><strong>Paul Chumbow</strong> · Chumbow Lab · Nairobi, Kenya<br><sub>Turning Ideas Into Systems That Work.</sub></p>
+
+
+## 2027 professional focus
+
+In 2027, my primary focus is supporting founders, executives and mission-driven teams as an **Executive Assistant & Founder Support** professional. I help keep communication, meetings, decisions, commitments and day-to-day operations moving with dependable follow-through.
+
+My supporting capabilities include:
+
+- Executive support: inbox and calendar coordination, meeting preparation, correspondence, research, follow-ups and decision tracking.
+- Operations coordination: task visibility, documentation, stakeholder communication, hand-offs and practical process improvement.
+- WordPress and website operations: WordPress administration, WooCommerce, theme/child-theme customisation, troubleshooting and maintenance.
+- SEO and digital publishing: content structure, on-page and technical SEO foundations, internal linking and structured data.
+- Practical AI-enabled workflows: research, drafting, documentation and workflow assistance with human review and confidentiality safeguards.
+
+I keep the distinction clear between live client work, project-based support, prototypes and portfolio demonstrations. I do not claim unverified client outcomes, production AI deployments, multi-user SaaS capability or guaranteed search results.
+
+**Chumbow Lab** — *Turning Ideas Into Systems That Work.*
+
+For current services, verified projects and professional enquiries, visit the [portfolio](https://paulchumbow254.lovable.app), [Hire Paul](https://paulchumbow254.lovable.app/hire), or [book a conversation](https://calendly.com/paulchumbow254/30min).
