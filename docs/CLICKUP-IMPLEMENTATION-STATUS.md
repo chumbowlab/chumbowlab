@@ -195,3 +195,10 @@ The Kenya 2027 elections article is non-partisan, educational and source-linked.
 ## Change-control confirmation — 2 January 2027
 
 No production WordPress content or settings were changed, no social content was published, no CRM records were modified, no calendar events were changed, no email was sent, and no source record was deleted or archived. The existing Professional Services Space and its records were preserved.
+
+
+## ClickUp quota and post-write verification caveat — 2 January 2027
+
+The last successful ClickUp readback occurred before two new task-create calls. At that read the workspace had 52 total tasks (49 open, 3 closed), 47 open tasks unassigned, 14 overdue and 14 waiting/blocked. Two task-create calls, three existing-task description updates and six Doc page updates then returned success. The two new tasks are expected to raise the workspace to 54 total / 51 open / 3 closed, with 48 open tasks unassigned, 14 overdue and one due-soon task (flight extension due 8 January); these expected post-write counts are not verified.
+
+A subsequent ClickUp readback was rejected at 100/100 daily calls, with a retry-after of approximately 6 hours 59 minutes. No further ClickUp calls were attempted. The six Doc page writes and the two task creations therefore remain pending readback. The 2 January snapshot appended to ClickUp pages reflects the pre-write count and must be corrected after the quota resets. Do not report the new tasks or Doc page as read-back verified until that check succeeds.
