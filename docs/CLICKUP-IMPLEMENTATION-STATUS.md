@@ -178,3 +178,20 @@ No production WordPress content/settings, CRM records, social posts, or calendar
 ### Editorial and content safety
 
 The Kenya 2027 elections article is non-partisan, educational and source-linked. It does not endorse any candidate, party or coalition. Electoral information must be verified against IEBC or other primary sources. Historical records, employment dates and project dates remain unchanged.
+
+
+## Verified daily executive checkpoint — 2 January 2027
+
+- Current ClickUp readback: 52 tasks total, 49 open and 3 closed; 47 of 49 open tasks are unassigned; 14 open tasks are overdue and 14 are waiting/blocked. No open task is due 3–9 January.
+- Notion HQ Tasks remains 55 rows / 42 active. Thirty-five active exact-title records already match ClickUp; seven unmatched items are unlinked and undated playbook ideas and remain deferred. Notion source records were preserved; no duplicate migration was required.
+- Two source-backed commitments were added to ClickUp: a flight-extension task due 8 January and a ministry-partnership follow-up with no owner or due date inferred. Three existing task descriptions were refreshed with current evidence.
+- Four existing native ClickUp master Docs were read back; a Client Lifecycle Playbooks supporting page was populated in the existing Delivery & Automation Playbooks Doc. Native dashboard and task-template operators remain unavailable in the connected catalogue. Custom fields remain plan-restricted by FIELD_073.
+- No event-driven sync was enabled: a tested end-to-end trigger/action with idempotency, deduplication, bounded retries and audit logging is not verified. Scheduled reviews are not real-time sync.
+- WordPress inventory reports both connected sites healthy. CMFI Kenya was last updated 1 January 2027 (27 posts, 52 pages, 25 active plugins, 84 media); Collactgo was last updated 21 November 2026 (20 posts, 24 pages, 17 active plugins, 10 media). PHP/Core patch levels and restorable backup evidence remain unverified; no production changes were made.
+- HubSpot returned zero open conversations; no CRM records changed. Metricool has no directly available connector; no social publishing or scheduling occurred.
+- A review-only Hostinger Mail draft was saved for a new ministry-partnership follow-up. No email was sent. Google Calendar was reviewed for 2–9 January; no event or account setting changed.
+- Lovable project knowledge was refreshed. The project remains published but its agent is needs_attention / out_of_credits; the knowledge update is not a code change or deployment.
+
+## Change-control confirmation — 2 January 2027
+
+No production WordPress content or settings were changed, no social content was published, no CRM records were modified, no calendar events were changed, no email was sent, and no source record was deleted or archived. The existing Professional Services Space and its records were preserved.
